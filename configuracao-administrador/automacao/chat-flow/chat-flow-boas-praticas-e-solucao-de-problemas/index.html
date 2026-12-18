@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Chat Flow - Boas práticas e solução de problemas · Conzap</title>
+<link rel="stylesheet" href="/static/style.css">
+<style>:root{--marca:#3f51b5}</style>
+<script src="/static/busca.js" defer></script>
+</head>
+<body>
+<header class="topo">
+<input type="checkbox" id="menu-abrir" class="menu-abrir" aria-label="Abrir o menu">
+<label for="menu-abrir" class="menu-botao" aria-hidden="true"><span></span><span></span><span></span></label>
+<a class="marca" href="/"><img src="/_marca/logo.png?v=7c3fc467be225fc6" alt=""><span class="marca-nome">Conzap</span></a>
+<div class="busca"><input id="busca" type="search" placeholder="Buscar na ajuda" autocomplete="off" aria-label="Buscar na ajuda"><ul id="busca-resultados" class="busca-resultados" hidden></ul></div>
+</header>
+<div class="corpo">
+<aside class="lateral"><nav class="menu" aria-label="Menu da documentação"><ul><li class="grupo"><details><summary><span>Primeiro acesso</span></summary><ul><li><a href="/primeiro-acesso/primeiro-acesso-ao-sistema/">Primeiro Acesso ao Sistema</a></li><li><a href="/primeiro-acesso/perfil-de-acesso-visao-geral/">Perfil de Acesso: Visão Geral</a></li></ul></details></li><li class="grupo"><details open><summary><span>Configuração do administrador</span></summary><ul><li><a href="/configuracao-administrador/visao-geral-admin/">Visão geral Admin</a></li><li><details><summary><a href="/configuracao-administrador/administracao-painel-admin/">Administração - Painel Admin</a></summary><ul><li><details><summary><a href="/configuracao-administrador/administracao-painel-admin/canais-de-comunicacao/">Canais de comunicação</a></summary><ul><li><details><summary><a href="/configuracao-administrador/administracao-painel-admin/canais-de-comunicacao/como-conectar-um-canal-sessao-numero/">Como conectar um canal (sessão/número)</a></summary><ul><li><a href="/configuracao-administrador/administracao-painel-admin/canais-de-comunicacao/como-conectar-um-canal-sessao-numero/distribuicao-automatica-de-atendimentos/">Distribuição Automática de Atendimentos</a></li></ul></details></li><li><a href="/configuracao-administrador/administracao-painel-admin/canais-de-comunicacao/whatsapp-oficial-oauth-app-sistema-com-coexistencia/">WhatsApp Oficial OAuth APP Conzap com coexistência</a></li><li><details><summary><a href="/configuracao-administrador/administracao-painel-admin/canais-de-comunicacao/modo-hibrido-como-conectar/">Modo híbrido - Como conectar</a></summary><ul><li><a href="/configuracao-administrador/administracao-painel-admin/canais-de-comunicacao/modo-hibrido-como-conectar/cobrancas-da-meta-outubro-2026/">Cobranças da Meta — Outubro 2026</a></li></ul></details></li><li><a href="/configuracao-administrador/administracao-painel-admin/canais-de-comunicacao/instagram-e-facebook-messenger-via-oauth-login/">Instagram e Facebook Messenger via OAuth (login)</a></li><li><a href="/configuracao-administrador/administracao-painel-admin/canais-de-comunicacao/whatsapp-oficial-via-api-cloud-waba/">Whatsapp Oficial via API Cloud WABA</a></li><li><a href="/configuracao-administrador/administracao-painel-admin/canais-de-comunicacao/canal-whatsapp-baileys/">Canal whatsapp Baileys</a></li><li><a href="/configuracao-administrador/administracao-painel-admin/canais-de-comunicacao/canal-whatsapp-zapo/">Canal whatsapp ZAPO</a></li><li><a href="/configuracao-administrador/administracao-painel-admin/canais-de-comunicacao/canal-whatsapp-webjs/">Canal whatsApp WebJs</a></li><li><details><summary><a href="/configuracao-administrador/administracao-painel-admin/canais-de-comunicacao/canal-evolution-api-nao-oficial/">Canal Evolution API (Não Oficial)</a></summary><ul><li><a href="/configuracao-administrador/administracao-painel-admin/canais-de-comunicacao/canal-evolution-api-nao-oficial/instalacao-evolution-api/">Instalação: Evolution API</a></li></ul></details></li><li><details><summary><a href="/configuracao-administrador/administracao-painel-admin/canais-de-comunicacao/canal-whatsapp-wuzapi-meow-api/">Canal whatsapp WUZAPI Meow API</a></summary><ul><li><a href="/configuracao-administrador/administracao-painel-admin/canais-de-comunicacao/canal-whatsapp-wuzapi-meow-api/instalacao-wuzapi-meow/">Instalação: Wuzapi (Meow)</a></li></ul></details></li><li><a href="/configuracao-administrador/administracao-painel-admin/canais-de-comunicacao/canal-whatsapp-z-api/">Canal whatsapp Z-API</a></li><li><a href="/configuracao-administrador/administracao-painel-admin/canais-de-comunicacao/canal-whatsapp-uazapi/">Canal whatsapp Uazapi</a></li><li><a href="/configuracao-administrador/administracao-painel-admin/canais-de-comunicacao/canal-dialog360-bsp/">Canal Dialog360 (BSP)</a></li><li><a href="/configuracao-administrador/administracao-painel-admin/canais-de-comunicacao/canal-gupshup-bsp/">Canal Gupshup (BSP)</a></li><li><a href="/configuracao-administrador/administracao-painel-admin/canais-de-comunicacao/telegram/">Telegram</a></li><li><a href="/configuracao-administrador/administracao-painel-admin/canais-de-comunicacao/webmail-gmail/">Webmail (Gmail)</a></li><li><a href="/configuracao-administrador/administracao-painel-admin/canais-de-comunicacao/e-mail-imap-smtp/">E-mail (IMAP/SMTP)</a></li><li><a href="/configuracao-administrador/administracao-painel-admin/canais-de-comunicacao/webchat/">Webchat</a></li><li><a href="/configuracao-administrador/administracao-painel-admin/canais-de-comunicacao/hub-notificame-face-insta-webchat-e-email/">Hub NotificaMe (Face, Insta, WebChat e Email)</a></li><li><a href="/configuracao-administrador/administracao-painel-admin/canais-de-comunicacao/canal-mercado-livre/">Canal Mercado Livre</a></li><li><a href="/configuracao-administrador/administracao-painel-admin/canais-de-comunicacao/canal-olx/">Canal OLX</a></li><li><a href="/configuracao-administrador/administracao-painel-admin/canais-de-comunicacao/canal-linkedin/">Canal LinkedIn</a></li><li><a href="/configuracao-administrador/administracao-painel-admin/canais-de-comunicacao/canal-youtube/">Canal Youtube</a></li><li><a href="/configuracao-administrador/administracao-painel-admin/canais-de-comunicacao/canal-tiktok/">Canal Tiktok</a></li><li><a href="/configuracao-administrador/administracao-painel-admin/canais-de-comunicacao/canal-woocommerce/">Canal WooCommerce</a></li></ul></details></li><li><a href="/configuracao-administrador/administracao-painel-admin/equipes/">Equipes</a></li><li><details><summary><a href="/configuracao-administrador/administracao-painel-admin/usuarios/">Usuários</a></summary><ul><li><a href="/configuracao-administrador/administracao-painel-admin/usuarios/perfis-de-acesso/">Perfil Personalizado</a></li></ul></details></li></ul></details></li><li><details open><summary><a href="/configuracao-administrador/automacao/">Automação</a></summary><ul><li><a href="/configuracao-administrador/automacao/agendamentos/">Agendamentos</a></li><li><a href="/configuracao-administrador/automacao/agentes-de-ia/">Agentes de IA</a></li><li><a href="/configuracao-administrador/automacao/aniversarios/">Aniversários</a></li><li><details open><summary><a href="/configuracao-administrador/automacao/chat-flow/">ChatFlow (chatbot)</a></summary><ul><li><a href="/configuracao-administrador/automacao/chat-flow/chat-flow-boas-praticas-e-solucao-de-problemas/" class="atual" aria-current="page">Chat Flow - Boas práticas e solução de problemas</a></li><li><a href="/configuracao-administrador/automacao/chat-flow/chat-flow-interacoes-disponiveis/">Chat Flow - Interações disponíveis</a></li><li><a href="/configuracao-administrador/automacao/chat-flow/chat-flow-configuracoes-do-fluxo/">Chat Flow - Configurações do Fluxo</a></li><li><a href="/configuracao-administrador/automacao/chat-flow/chat-flow-exemplo-menu-departamentos/">Chat Flow - Exemplo: Menu Departamentos</a></li><li><a href="/configuracao-administrador/automacao/chat-flow/chat-flow-exemplo-qualificacao-de-lead-com-captura-de-dados/">Chat Flow - Exemplo: Qualificação de lead com captura de dados</a></li><li><a href="/configuracao-administrador/automacao/chat-flow/chat-flow-exemplo-fluxo-com-horario-de-atendimento/">Chat Flow - Exemplo: Fluxo com horário de atendimento</a></li><li><a href="/configuracao-administrador/automacao/chat-flow/chatbot-com-fila-sequencial-para-novos-atendimentos/">Chatbot com Fila Sequencial para Novos Atendimentos</a></li><li><a href="/configuracao-administrador/automacao/chat-flow/chat-flow-exemplo-multiplos-horarios-e-captura-de-nome/">Chat Flow - Exemplo: Múltiplos horários e captura de nome</a></li><li><a href="/configuracao-administrador/automacao/chat-flow/distribuicao-sequencial-chatflow/">Distribuição sequencial ChatFlow</a></li></ul></details></li><li><a href="/configuracao-administrador/automacao/automacao-instagram/">Automação Instagram</a></li></ul></details></li><li><details><summary><a href="/configuracao-administrador/gestao-comercial/">Gestão Comercial</a></summary><ul><li><details><summary><a href="/configuracao-administrador/gestao-comercial/operacao-gestao-comercial/">Operação (Gestão comercial)</a></summary><ul><li><a href="/configuracao-administrador/gestao-comercial/operacao-gestao-comercial/agendamento-publico/">Agendamento Público</a></li><li><a href="/configuracao-administrador/gestao-comercial/operacao-gestao-comercial/catalogo/">Catálogo</a></li><li><a href="/configuracao-administrador/gestao-comercial/operacao-gestao-comercial/cobranca/">Cobrança</a></li><li><a href="/configuracao-administrador/gestao-comercial/operacao-gestao-comercial/etiquetas/">Etiquetas</a></li><li><a href="/configuracao-administrador/gestao-comercial/operacao-gestao-comercial/fechamentos/">Fechamentos</a></li><li><a href="/configuracao-administrador/gestao-comercial/operacao-gestao-comercial/filas/">Filas</a></li><li><a href="/configuracao-administrador/gestao-comercial/operacao-gestao-comercial/horarios-de-atendimento/">Horários de Atendimento</a></li><li><a href="/configuracao-administrador/gestao-comercial/operacao-gestao-comercial/notas/">Notas</a></li><li><a href="/configuracao-administrador/gestao-comercial/operacao-gestao-comercial/nuvemshop/">Nuvemshop</a></li></ul></details></li><li><details><summary><a href="/configuracao-administrador/gestao-comercial/analises-e-registros/">Análises e Registros</a></summary><ul><li><a href="/configuracao-administrador/gestao-comercial/analises-e-registros/avaliacoes/">Avaliações</a></li><li><a href="/configuracao-administrador/gestao-comercial/analises-e-registros/log-ligacoes/">Log Ligações</a></li><li><a href="/configuracao-administrador/gestao-comercial/analises-e-registros/painel-de-atendimentos/">Painel de Atendimentos</a></li><li><a href="/configuracao-administrador/gestao-comercial/analises-e-registros/protocolos/">Protocolos</a></li><li><a href="/configuracao-administrador/gestao-comercial/analises-e-registros/relatorios/">Relatórios</a></li><li><a href="/configuracao-administrador/gestao-comercial/analises-e-registros/wavoip/">WaVoIP - Gestão comercial</a></li></ul></details></li></ul></details></li><li><details><summary><a href="/configuracao-administrador/configuracao/">Configuração Admin</a></summary><ul><li><a href="/configuracao-administrador/configuracao/api/">API - Configurações</a></li><li><a href="/configuracao-administrador/configuracao/creditos-de-ia/">Créditos de IA</a></li><li><details><summary><a href="/configuracao-administrador/configuracao/integracoes-meta/">Integrações Meta</a></summary><ul><li><a href="/configuracao-administrador/configuracao/integracoes-meta/login-oauth-contas-meta-configuracoes/">Login / OAuth — Contas Meta (Configurações)</a></li><li><a href="/configuracao-administrador/configuracao/integracoes-meta/whatsapp-contas-meta/">WhatsApp — Contas Meta</a></li><li><a href="/configuracao-administrador/configuracao/integracoes-meta/instagram-contas-meta/">Instagram — Contas Meta</a></li><li><a href="/configuracao-administrador/configuracao/integracoes-meta/facebook-contas-meta/">Facebook — Contas Meta</a></li><li><a href="/configuracao-administrador/configuracao/integracoes-meta/configuracoes-integracoes-meta/">Configurações — Integrações Meta</a></li><li><a href="/configuracao-administrador/configuracao/integracoes-meta/templates-integracoes-meta/">Templates — Integrações Meta</a></li></ul></details></li><li><a href="/configuracao-administrador/configuracao/log-auditoria-admin/">Log auditoria (admin)</a></li></ul></details></li><li><details><summary><a href="/configuracao-administrador/configuracoes-painel-admin/">Configurações Painel Admin</a></summary><ul><li><details><summary><a href="/configuracao-administrador/configuracoes-painel-admin/configuracoes-gerais/">Configurações Gerais</a></summary><ul><li><a href="/configuracao-administrador/configuracoes-painel-admin/configuracoes-gerais/smtp/">SMTP</a></li><li><a href="/configuracao-administrador/configuracoes-painel-admin/configuracoes-gerais/autenticacao-em-2-fatores/">Autenticação em 2 Fatores</a></li><li><a href="/configuracao-administrador/configuracoes-painel-admin/configuracoes-gerais/importar-historico-de-conversas/">Importar histórico de conversas</a></li><li><a href="/configuracao-administrador/configuracoes-painel-admin/configuracoes-gerais/visibilidade-de-tickets-para-usuarios-atendentes/">Visibilidade de Tickets para usuários (atendentes)</a></li><li><a href="/configuracao-administrador/configuracoes-painel-admin/configuracoes-gerais/transbordo-de-mensagem-processo-de-selecao/">Transbordo de mensagem (processo de seleção)</a></li><li><a href="/configuracao-administrador/configuracoes-painel-admin/configuracoes-gerais/tipo-de-listagem-de-mensagens/">Tipo de Listagem de Mensagens</a></li><li><a href="/configuracao-administrador/configuracoes-painel-admin/configuracoes-gerais/carencia-pos-atendimento/">Carência pós-atendimento</a></li></ul></details></li><li><details><summary><a href="/configuracao-administrador/configuracoes-painel-admin/bots-e-ia/">Bots e IA</a></summary><ul><li><a href="/configuracao-administrador/configuracoes-painel-admin/bots-e-ia/copiloto-de-ia/">Copiloto de IA</a></li></ul></details></li><li><details><summary><a href="/configuracao-administrador/configuracoes-painel-admin/integracoes/">Integrações</a></summary><ul><li><a href="/configuracao-administrador/configuracoes-painel-admin/integracoes/bsp-dialog360-e-gupshup/">BSP: Dialog360 e Gupshup</a></li><li><a href="/configuracao-administrador/configuracoes-painel-admin/integracoes/rastreamento-de-conversoes/">Rastreamento de Conversão Meta Ads</a></li><li><a href="/configuracao-administrador/configuracoes-painel-admin/integracoes/habilitar-webhooks/">Habilitar Webhooks</a></li><li><a href="/configuracao-administrador/configuracoes-painel-admin/integracoes/habilitar-webchat/">Habilitar Webchat</a></li><li><a href="/configuracao-administrador/configuracoes-painel-admin/integracoes/habilitar-google-calendar/">Habilitar Google Calendar</a></li><li><a href="/configuracao-administrador/configuracoes-painel-admin/integracoes/habilitar-z-api/">Habilitar Z-API</a></li><li><a href="/configuracao-administrador/configuracoes-painel-admin/integracoes/habilitar-uazapi/">Habilitar UazAPI</a></li><li><a href="/configuracao-administrador/configuracoes-painel-admin/integracoes/habilitar-evolution/">Habilitar Evolution</a></li><li><a href="/configuracao-administrador/configuracoes-painel-admin/integracoes/habilitar-wuzapi/">Habilitar Wuzapi</a></li><li><a href="/configuracao-administrador/configuracoes-painel-admin/integracoes/habilitar-hub-notificame/">Habilitar Hub NotificaMe</a></li><li><a href="/configuracao-administrador/configuracoes-painel-admin/integracoes/habilitar-rocketchat/">Habilitar Rocketchat</a></li><li><a href="/configuracao-administrador/configuracoes-painel-admin/integracoes/habilitar-sms/">Habilitar SMS</a></li><li><a href="/configuracao-administrador/configuracoes-painel-admin/integracoes/habilitar-groqcloud/">Habilitar GroqCloud</a></li><li><a href="/configuracao-administrador/configuracoes-painel-admin/integracoes/habilitar-vapi/">Habilitar VAPI</a></li></ul></details></li><li><details><summary><a href="/configuracao-administrador/configuracoes-painel-admin/apps-configuracoes/">Apps (Configurações)</a></summary><ul><li><a href="/configuracao-administrador/configuracoes-painel-admin/apps-configuracoes/linkedin-configuracao-apps/">LinkedIn - Configuração Apps</a></li><li><a href="/configuracao-administrador/configuracoes-painel-admin/apps-configuracoes/mercado-livre-configuracao-apps/">Mercado Livre - Configuração Apps</a></li><li><a href="/configuracao-administrador/configuracoes-painel-admin/apps-configuracoes/olx-configuracao-apps/">OLX - Configuração Apps</a></li><li><a href="/configuracao-administrador/configuracoes-painel-admin/apps-configuracoes/rocket.chat-configuracao-apps/">Rocket.chat - Configuração Apps</a></li><li><a href="/configuracao-administrador/configuracoes-painel-admin/apps-configuracoes/tiktok-configuracao-apps/">Tiktok - Configuração Apps</a></li><li><a href="/configuracao-administrador/configuracoes-painel-admin/apps-configuracoes/woocommerce-configuracao-apps/">WooCommerce - Configuração Apps</a></li><li><a href="/configuracao-administrador/configuracoes-painel-admin/apps-configuracoes/nuvemshop-configuracoes-apps/">Nuvemshop - Configurações Apps</a></li><li><a href="/configuracao-administrador/configuracoes-painel-admin/apps-configuracoes/google-configuracao-apps/">Google - Configuração Apps</a></li><li><a href="/configuracao-administrador/configuracoes-painel-admin/apps-configuracoes/youtube-configuracao-apps/">Youtube - Configuração Apps</a></li></ul></details></li><li><details><summary><a href="/configuracao-administrador/configuracoes-painel-admin/sessoes/">Sessões</a></summary><ul><li><a href="/configuracao-administrador/configuracoes-painel-admin/sessoes/listar-sessoes/">Listar Sessões</a></li></ul></details></li><li><details><summary><a href="/configuracao-administrador/configuracoes-painel-admin/crm/">CRM</a></summary><ul><li><a href="/configuracao-administrador/configuracoes-painel-admin/crm/gerenciar-kanban/">Gerenciar Kanban</a></li><li><a href="/configuracao-administrador/configuracoes-painel-admin/crm/demanda/">Demanda</a></li><li><a href="/configuracao-administrador/configuracoes-painel-admin/crm/variaveis/">Variáveis</a></li></ul></details></li></ul></details></li></ul></details></li><li class="grupo"><details><summary><span>Ferramentas do atendimento</span></summary><ul><li><details><summary><a href="/ferramentas-do-atendimento/home-e-dashboard/">Home e Dashboard</a></summary><ul><li><a href="/ferramentas-do-atendimento/home-e-dashboard/home/">Home</a></li><li><a href="/ferramentas-do-atendimento/home-e-dashboard/dashboard/">Dashboard</a></li><li><a href="/ferramentas-do-atendimento/home-e-dashboard/barra-de-ferramenta-geral/">Barra de ferramenta geral</a></li></ul></details></li><li><details><summary><a href="/ferramentas-do-atendimento/atendimento/">Atendimento</a></summary><ul><li><details><summary><a href="/ferramentas-do-atendimento/atendimento/tela-de-atendimento/">Tela de Atendimento</a></summary><ul><li><a href="/ferramentas-do-atendimento/atendimento/tela-de-atendimento/menu-dos-atendimentos/">Menu dos atendimentos</a></li><li><a href="/ferramentas-do-atendimento/atendimento/tela-de-atendimento/barra-de-mensagem/">Barra de Mensagem</a></li><li><a href="/ferramentas-do-atendimento/atendimento/tela-de-atendimento/acesso-rapido-atendimento/">Acesso Rápido - Atendimento</a></li><li><a href="/ferramentas-do-atendimento/atendimento/tela-de-atendimento/detalhes-do-contato/">Detalhes do contato</a></li><li><a href="/ferramentas-do-atendimento/atendimento/tela-de-atendimento/atendimento-waba-api-oficial/">Atendimento WABA (Api Oficial)</a></li><li><a href="/ferramentas-do-atendimento/atendimento/tela-de-atendimento/tipos-de-arquivos-suportados-para-envio/">Tipos de Arquivos Suportados para Envio</a></li><li><a href="/ferramentas-do-atendimento/atendimento/tela-de-atendimento/visualizacao-de-grupos/">Visualização de grupos</a></li></ul></details></li><li><a href="/ferramentas-do-atendimento/atendimento/chat-privado/">Chat Privado</a></li><li><details><summary><a href="/ferramentas-do-atendimento/atendimento/contatos/">Contatos</a></summary><ul><li><a href="/ferramentas-do-atendimento/atendimento/contatos/restricao-de-acesso-a-contatos/">Restrição de Acesso a Contatos</a></li></ul></details></li></ul></details></li><li><details><summary><a href="/ferramentas-do-atendimento/comunicacao-e-marketing/">Comunicação e marketing</a></summary><ul><li><a href="/ferramentas-do-atendimento/comunicacao-e-marketing/campanhas-disparo-em-massa/">Campanhas (Disparo em Massa)</a></li><li><a href="/ferramentas-do-atendimento/comunicacao-e-marketing/e-mail-marketing/">E-mail Marketing</a></li><li><details><summary><a href="/ferramentas-do-atendimento/comunicacao-e-marketing/envio-em-massa/">Envio em Massa</a></summary><ul><li><a href="/ferramentas-do-atendimento/comunicacao-e-marketing/envio-em-massa/envio-em-massa-template-api-oficial/">Envio em Massa - Template API Oficial</a></li><li><a href="/ferramentas-do-atendimento/comunicacao-e-marketing/envio-em-massa/envio-em-massa-template-variavel-api-oficial/">Envio em Massa - Template Variável API Oficial</a></li><li><a href="/ferramentas-do-atendimento/comunicacao-e-marketing/envio-em-massa/envio-em-massa-texto/">Envio em massa - Texto</a></li><li><a href="/ferramentas-do-atendimento/comunicacao-e-marketing/envio-em-massa/envio-em-massa-texto-variavel/">Envio em massa - Texto Variável</a></li><li><a href="/ferramentas-do-atendimento/comunicacao-e-marketing/envio-em-massa/envio-em-massa-wavoip/">Envio em Massa - Wavoip</a></li><li><a href="/ferramentas-do-atendimento/comunicacao-e-marketing/envio-em-massa/envio-em-massa-sms/">Envio em massa - SMS</a></li><li><a href="/ferramentas-do-atendimento/comunicacao-e-marketing/envio-em-massa/envio-em-massa-relatorio/">Envio em massa - Relatório</a></li></ul></details></li><li><a href="/ferramentas-do-atendimento/comunicacao-e-marketing/galeria/">Galeria</a></li><li><a href="/ferramentas-do-atendimento/comunicacao-e-marketing/eventos-do-google-calendar/">Eventos do Google Calendar</a></li><li><a href="/ferramentas-do-atendimento/comunicacao-e-marketing/gestao-de-grupos/">Gestão de grupos</a></li><li><details><summary><a href="/ferramentas-do-atendimento/comunicacao-e-marketing/mensagens-rapidas/">Mensagens Rápidas</a></summary><ul><li><a href="/ferramentas-do-atendimento/comunicacao-e-marketing/mensagens-rapidas/como-remover-mensagens-rapidas-de-usuarios-excluidos/">Como remover mensagens rápidas de usuários excluídos</a></li></ul></details></li><li><details><summary><a href="/ferramentas-do-atendimento/comunicacao-e-marketing/redes-sociais-comentarios/">Redes Sociais - Comentários</a></summary><ul><li><a href="/ferramentas-do-atendimento/comunicacao-e-marketing/redes-sociais-comentarios/comentarios-e-posts-facebook/">Comentários e Posts Facebook</a></li><li><a href="/ferramentas-do-atendimento/comunicacao-e-marketing/redes-sociais-comentarios/comentarios-e-posts-instagram/">Comentários e Posts Instagram</a></li><li><a href="/ferramentas-do-atendimento/comunicacao-e-marketing/redes-sociais-comentarios/comentarios-tiktok/">Comentários Tiktok</a></li><li><a href="/ferramentas-do-atendimento/comunicacao-e-marketing/redes-sociais-comentarios/comentarios-youtube/">Comentários Youtube</a></li></ul></details></li></ul></details></li><li><details><summary><a href="/ferramentas-do-atendimento/gestao/">Gestão</a></summary><ul><li><a href="/ferramentas-do-atendimento/gestao/agenda/">Agenda</a></li><li><details><summary><a href="/ferramentas-do-atendimento/gestao/funil-de-vendas/">Funil de vendas</a></summary><ul><li><a href="/ferramentas-do-atendimento/gestao/funil-de-vendas/dashboard-funil-de-vendas/">Dashboard - Funil de Vendas</a></li><li><a href="/ferramentas-do-atendimento/gestao/funil-de-vendas/kanban-funil-de-vendas/">Kanban — Funil de Vendas</a></li><li><a href="/ferramentas-do-atendimento/gestao/funil-de-vendas/pipelines-funil-de-vendas/">Pipelines — Funil de Vendas</a></li><li><a href="/ferramentas-do-atendimento/gestao/funil-de-vendas/calendario-funil-de-vendas/">Calendário - Funil de vendas</a></li><li><a href="/ferramentas-do-atendimento/gestao/funil-de-vendas/acoes-do-pipeline-funil-de-vendas/">Ações do Pipeline -Funil de Vendas</a></li><li><a href="/ferramentas-do-atendimento/gestao/funil-de-vendas/acoes-de-ticket-funil-de-vendas/">Ações de Ticket - Funil de Vendas</a></li></ul></details></li><li><a href="/ferramentas-do-atendimento/gestao/kanban-de-atendimento/">Kanban de atendimento</a></li><li><a href="/ferramentas-do-atendimento/gestao/tarefas/">Tarefas</a></li></ul></details></li><li><a href="/ferramentas-do-atendimento/conta-meu-perfil/">Conta - Meu perfil</a></li></ul></details></li><li class="grupo"><details><summary><span>Ferramentas adicionais e integrações</span></summary><ul><li><a href="/ferramentas-adicionais-e-integracoes/visao-geral-ferramentas-adicionais-e-integracoes/">Visão geral - Ferramentas Adicionais e Integrações</a></li><li><a href="/ferramentas-adicionais-e-integracoes/ligacoes-no-sistema-telefonia-e-voz/">Ligações no Conzap (Telefonia e Voz)</a></li><li><a href="/ferramentas-adicionais-e-integracoes/notificacoes-aplicativo-web-push/">Notificações Aplicativo (web push)</a></li><li><a href="/ferramentas-adicionais-e-integracoes/wavoip-ligacoes-pelo-whatsapp/">Wavoip - Ligações pelo WhatsApp</a></li></ul></details></li><li class="grupo"><details><summary><a href="/api-oficial-waba/">API Oficial do WhatsApp (WABA)</a></summary><ul><li><details><summary><a href="/api-oficial-waba/whatsapp-oficial-cadastro-incorporado-e-coexistencia-com-app-proprio/">Whatsapp Oficial- Cadastro Incorporado e Coexistência com APP próprio</a></summary><ul><li><a href="/api-oficial-waba/whatsapp-oficial-cadastro-incorporado-e-coexistencia-com-app-proprio/como-aprovar-seu-app-da-meta/">Como aprovar seu App da Meta</a></li></ul></details></li><li><a href="/api-oficial-waba/ligacoes-de-voz-na-api-oficial-waba/">Ligações de voz na API Oficial (WABA)</a></li><li><a href="/api-oficial-waba/exemplo-de-fluxo-no-n8n-api-sistema-waba/">Exemplo de fluxo no N8N + API Conzap + WABA</a></li><li><a href="/api-oficial-waba/cobrancas-da-meta-whatsapp-business-platform/">Cobranças da Meta (WhatsApp Business Platform)</a></li></ul></details></li><li class="grupo"><details><summary><a href="/facebook-e-instagram-nativo/">Facebook e Instagram</a></summary><ul><li><a href="/facebook-e-instagram-nativo/canal-instagram-nativo-beta/">Canal Instagram Nativo (BETA)</a></li><li><a href="/facebook-e-instagram-nativo/canal-facebook-messenger-nativo-beta/">Canal Facebook Messenger Nativo (BETA)</a></li><li><a href="/facebook-e-instagram-nativo/bm-do-facebook/">BM do Facebook</a></li></ul></details></li><li class="grupo"><a href="/integrando-apis-externas-evolution-wuzapi-z-api-uazapi/">Outras conexões</a></li><li class="grupo"><a href="/duvidas-frequentes/">Dúvidas frequentes</a></li><li class="grupo"><details><summary><span>Referência da API</span></summary><ul><li><details><summary><a href="/referencia-da-api/">Referência da API</a></summary><ul><li><a href="/referencia-da-api/agendamentos-e-lembretes/">📅 Agendamentos E Lembretes</a></li><li><a href="/referencia-da-api/campanhas/">📣 Campanhas</a></li><li><a href="/referencia-da-api/canais-e-sessoes/">🔌 Canais E Sessões</a></li><li><a href="/referencia-da-api/contatos/">👤 Contatos</a></li><li><a href="/referencia-da-api/crm-pipeline/">🏗️ CRM Pipeline</a></li><li><a href="/referencia-da-api/dashboard/">📊 Dashboard</a></li><li><a href="/referencia-da-api/envio-em-lote/">📤 Envio Em Lote</a></li><li><a href="/referencia-da-api/envio-por-ticket/">🎯 Envio Por Ticket</a></li><li><a href="/referencia-da-api/galeria/">📂 Galeria</a></li><li><a href="/referencia-da-api/grupos-whats-app/">👥 Grupos Whats App</a></li><li><a href="/referencia-da-api/interativo-baileys/">🟢 Interativo Baileys</a></li><li><a href="/referencia-da-api/interativo-zapo/">🟢 Interativo Zapo</a></li><li><a href="/referencia-da-api/interativo-instagram/">📷 Interativo Instagram</a></li><li><a href="/referencia-da-api/interativo-messenger/">💬 Interativo Messenger</a></li><li><a href="/referencia-da-api/interativo-uaz-api/">🟩 Interativo Uaz API</a></li><li><a href="/referencia-da-api/interativo-waba/">🔘 Interativo Waba</a></li><li><a href="/referencia-da-api/kanban-tags-motivos-filas/">🏷️ Kanban / Tags / Motivos / Filas</a></li><li><a href="/referencia-da-api/listagens/">📊 Listagens</a></li><li><a href="/referencia-da-api/listagens-utilitarias/">🔍 Listagens Utilitárias</a></li><li><a href="/referencia-da-api/logs-de-chamadas/">📞 Logs De Chamadas</a></li><li><a href="/referencia-da-api/mensagens/">📨 Mensagens</a></li><li><a href="/referencia-da-api/mensagens-avancadas/">📨 Mensagens Avançadas</a></li><li><a href="/referencia-da-api/mensagens-em-grupo/">👥 Mensagens Em Grupo</a></li><li><a href="/referencia-da-api/oportunidades/">💼 Oportunidades</a></li><li><a href="/referencia-da-api/templates-waba/">📋 Templates WABA</a></li><li><a href="/referencia-da-api/tenant-api/">🏢 Tenant API</a></li><li><a href="/referencia-da-api/tickets/">🎫 Tickets</a></li><li><a href="/referencia-da-api/tickets-extras/">🎫 Tickets Extras</a></li><li><a href="/referencia-da-api/to-do-list/">✅ To Do List</a></li><li><a href="/referencia-da-api/usuarios/">👥 Usuários</a></li><li><a href="/referencia-da-api/models/">Models</a></li></ul></details></li></ul></details></li></ul></nav></aside>
+<main class="conteudo">
+<p class="trilha">Configuração do administrador</p>
+<h1>Chat Flow - Boas práticas e solução de problemas</h1>
+
+<div class="hint hint-warning">
+<p><strong>Disponível para o perfil:</strong> Administrador e Supervisor</p>
+</div>
+<hr />
+<h3>Antes de criar: planeje o fluxo primeiro</h3>
+<p>Abrir o canvas sem planejar é a causa número um de fluxos com comportamento imprevisível. Antes de criar qualquer etapa, responda:</p>
+<ul>
+<li>Qual será a mensagem inicial?</li>
+<li>Quais opções o cliente poderá escolher?</li>
+<li>O que acontece com cada resposta?</li>
+<li>Quando o bot transfere para um humano?</li>
+<li>O que acontece se o cliente não responder?</li>
+<li>O que acontece se o cliente responder algo inválido?</li>
+<li>Como o atendimento é encerrado?</li>
+</ul>
+<p><strong>Um bom fluxo tem começo, meio e fim claros.</strong> Fluxos sem finalização definida são a principal causa de bot respondendo quando não deveria.</p>
+<hr />
+<h3>Nova etapa precisa estar conectada</h3>
+<p>Criar uma etapa no canvas <strong>não</strong> faz ela aparecer para o cliente automaticamente.</p>
+<p>Para uma etapa funcionar, ela precisa estar apontada por uma <strong>condição da etapa anterior</strong>.</p>
+<p><strong>Exemplo de erro:</strong></p>
+<ul>
+<li>Você cria a etapa "Suporte"</li>
+<li>Mas na etapa "Menu principal" não há nenhuma condição apontando para "Suporte"</li>
+<li>Resultado: o cliente nunca chega lá</li>
+</ul>
+<p><strong>Como resolver:</strong> após criar uma etapa, vá na etapa anterior, adicione uma condição e aponte para a nova etapa criada.</p>
+<div class="hint hint-info">
+<p>Use o botão <strong>Avisos</strong> no canvas para identificar etapas sem conexão e outros problemas de configuração no fluxo.</p>
+</div>
+<hr />
+<h3>A ordem das interações dentro de uma etapa importa</h3>
+<p>O bot executa as interações <strong>de cima para baixo</strong>, em sequência. A ordem que você configura é a ordem que o cliente vive.</p>
+<p><strong>Ordem recomendada dentro de uma etapa:</strong></p>
+<ol>
+<li>Mensagens e delays (o que o cliente vai receber)</li>
+<li>Ações de CRM (etiqueta, kanban, oportunidade, notas)</li>
+<li>Integrações externas — webhook, n8n, IA (quando necessário)</li>
+<li>Transferência — sempre como última ação</li>
+</ol>
+<div class="hint hint-danger">
+<p><strong>Nunca coloque uma integração externa (Typebot, IA, n8n, VAPI) no meio de uma etapa com outras ações depois dela.</strong><br />
+Quando a integração assume o controle, o fluxo interno pode continuar executando as interações seguintes em paralelo — gerando mensagens duplicadas, tickets extras ou comportamento inesperado.</p>
+</div>
+<hr />
+<h3>Bot continua respondendo após a transferência</h3>
+<p>Esse é o problema mais relatado. O bot transfere o atendimento, mas continua respondendo novas mensagens do cliente.</p>
+<p><strong>Causas mais comuns e como resolver:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Causa</th>
+<th>Como resolver</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>O fluxo não encerra a atuação do bot após transferir</td>
+<td>Adicione a interação <strong>Bloquear Chatbot</strong> logo após o Transferir</td>
+</tr>
+<tr>
+<td>Outra automação ativa no canal (Typebot, Dify, n8n, IA)</td>
+<td>Verifique se outra integração está respondendo em paralelo no mesmo canal</td>
+</tr>
+<tr>
+<td>A transferência foi usada como encerramento do fluxo</td>
+<td>Transferir encaminha o ticket — não bloqueia o bot. Use sempre Bloquear Chatbot quando necessário</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Resumo das três ações e o que cada uma faz:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ação</th>
+<th>O que faz</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Transferir</strong></td>
+<td>Encaminha o ticket para uma fila ou usuário</td>
+</tr>
+<tr>
+<td><strong>Bloquear Chatbot</strong></td>
+<td>Impede que o bot responda futuras mensagens daquele contato</td>
+</tr>
+<tr>
+<td><strong>Encerrar (ação da condição)</strong></td>
+<td>Fecha o ticket e envia a mensagem de despedida</td>
+</tr>
+</tbody>
+</table>
+<p>Para garantir que o bot pare completamente após transferir, use as três em sequência quando necessário: Transferir → Bloquear Chatbot. Se quiser encerrar sem transferir, use a ação Encerrar na condição.</p>
+<hr />
+<h3>Integrações externas no fluxo</h3>
+<p>Algumas interações passam o controle da conversa para sistemas externos (Typebot, ChatGPT, n8n, Dify, VAPI). Quando isso acontece, o fluxo interno do Conzap <strong>não deve continuar executando ações em paralelo</strong>.</p>
+<p><strong>Regra:</strong> posicione sempre como <strong>última interação da etapa</strong>, sem nada depois dela.</p>
+<p><strong>Problemas causados por posicionar errado:</strong></p>
+<ul>
+<li>Cliente recebe mensagens duplicadas (bot interno + Typebot respondendo juntos)</li>
+<li>n8n reenvia o evento como nova mensagem e cria ticket duplicado</li>
+<li>IA responde depois que o atendimento já foi transferido para um humano</li>
+<li>Webhook dispara múltiplas vezes para a mesma conversa</li>
+</ul>
+<p><strong>Como evitar:</strong> defina claramente qual sistema controla cada momento da conversa. Quando a integração externa assume, o bot interno encerra.</p>
+<hr />
+<h3>Variáveis — use de forma sequencial</h3>
+<p>As variáveis capturadas em etapas do fluxo ficam disponíveis para uso nas etapas seguintes.</p>
+<p><strong>Regra prática:</strong> capture na etapa N, use na etapa N+1.</p>
+<p><strong>Funciona bem:</strong></p>
+<blockquote>
+<p>Etapa 1 captura o nome → Etapa 2 usa <code>{{nome_cliente}}</code> na mensagem</p>
+</blockquote>
+<p><strong>Evite:</strong></p>
+<blockquote>
+<p>Capturar 5 variáveis em etapas diferentes e montar um resumo final várias etapas depois — o comportamento pode não ser o esperado dependendo de como o fluxo se ramifica</p>
+</blockquote>
+<p><strong>Para enviar todos os dados coletados para um sistema externo:</strong> use um <strong>Webhook Avançado</strong> ao final do fluxo — ele consegue montar o payload completo com todas as variáveis capturadas até aquele ponto.</p>
+<hr />
+<h3>Configure sempre o fallback e o máximo de tentativas</h3>
+<p><strong>Fallback (Opção inválida):</strong> mensagem enviada quando o cliente responde algo que não bate em nenhuma condição da etapa atual.</p>
+<p>Sem fallback, o cliente fica parado sem orientação. Configure sempre no <strong>nó Configurações</strong> do fluxo.</p>
+<blockquote>
+<p>Exemplo: "Não entendi sua resposta. Por favor, escolha 1 para Comercial ou 2 para Suporte."</p>
+</blockquote>
+<p><strong>Máximo de tentativas:</strong> após N respostas inválidas consecutivas, o bot toma uma ação definida (transferir, encerrar, etc.). O padrão é 3 tentativas.</p>
+<p>Sem esse limite, o cliente pode ficar em loop dentro do fluxo respondendo coisas que o bot não entende, indefinidamente.</p>
+<hr />
+<h3>Dois chatbots respondendo ao mesmo tempo</h3>
+<p>Quando o canal possui mais de uma automação ativa — por exemplo, o Chat Flow do Conzap e um Typebot ou uma IA configurada — é preciso garantir que apenas um responda por vez.</p>
+<p><strong>Sinais de que isso está acontecendo:</strong></p>
+<ul>
+<li>Cliente recebe mensagens duplicadas ou fora de ordem</li>
+<li>Bot responde depois que o atendente já assumiu</li>
+<li>Atendente vê mensagens que não enviou</li>
+</ul>
+<p><strong>Como diagnosticar:</strong> verifique as configurações do canal e confirme quais automações estão ativas. Desative ou organize a ordem de prioridade entre elas.</p>
+<hr />
+<h3>Checklist de revisão</h3>
+<p>Antes de ativar um fluxo, verifique cada item:</p>
+<p><strong>Configuração básica</strong></p>
+<ul>
+<li>[ ] O fluxo está vinculado ao canal correto?</li>
+<li>[ ] O fluxo está marcado como <strong>Ativo</strong>?</li>
+<li>[ ] O número de teste foi removido (ou está correto para o ambiente)?</li>
+</ul>
+<p><strong>Estrutura do fluxo</strong></p>
+<ul>
+<li>[ ] Todas as etapas têm pelo menos uma condição apontando para algum lugar?</li>
+<li>[ ] Existe uma condição "Qualquer resposta" como última opção em cada etapa com menu?</li>
+<li>[ ] Nenhuma etapa criada ficou sem conexão com a etapa anterior?</li>
+</ul>
+<p><strong>Configurações do fluxo (nó Configurações)</strong></p>
+<ul>
+<li>[ ] Mensagem de fallback (opção inválida) configurada?</li>
+<li>[ ] Máximo de tentativas definido com ação de saída?</li>
+<li>[ ] Timeout (ausência de resposta) configurado com tempo e ação definidos?</li>
+<li>[ ] Mensagem de despedida configurada (quando o bot encerra o ticket)?</li>
+</ul>
+<p><strong>Finalização</strong></p>
+<ul>
+<li>[ ] O fluxo tem uma saída clara para cada caminho possível?</li>
+<li>[ ] "Bloquear Chatbot" está sendo usado após as transferências?</li>
+<li>[ ] Integrações externas estão na última posição da etapa?</li>
+<li>[ ] Não há etapas "soltas" no canvas que o cliente nunca alcança?</li>
+</ul>
+<p><strong>Se o fluxo não funcionar como esperado, verifique também:</strong></p>
+<ul>
+<li>[ ] O canal está conectado e ativo?</li>
+<li>[ ] A conversa foi iniciada pelo cliente (não pelo sistema)?</li>
+<li>[ ] O atendimento já foi assumido por um usuário antes do bot atuar?</li>
+<li>[ ] Existe outra automação ativa no canal (Typebot, IA, n8n, Dify)?</li>
+<li>[ ] A resposta do cliente corresponde exatamente ao valor configurado na condição?</li>
+</ul>
+<hr />
+<h3>Páginas relacionadas</h3>
+<ul>
+<li><a href="/configuracao-administrador/automacao/chat-flow/">Chat Flow — Como funciona</a></li>
+<li><a href="/configuracao-administrador/automacao/chat-flow/chat-flow-interacoes-disponiveis/">Interações disponíveis</a></li>
+<li><a href="/configuracao-administrador/automacao/chat-flow/chat-flow-configuracoes-do-fluxo/">Configurações do Fluxo</a></li>
+<li><a href="/configuracao-administrador/automacao/chat-flow/chat-flow-exemplo-menu-departamentos/">Exemplo: Menu de departamentos</a></li>
+<li><a href="/configuracao-administrador/automacao/chat-flow/chat-flow-exemplo-qualificacao-de-lead-com-captura-de-dados/">Exemplo: Qualificação de lead com captura de dados</a></li>
+<li><a href="/configuracao-administrador/automacao/chat-flow/chat-flow-exemplo-fluxo-com-horario-de-atendimento/">Exemplo: Fluxo com horário de atendimento</a></li>
+</ul>
+
+<nav class="paginacao" aria-label="Navegação entre páginas"><a class="anterior" href="/configuracao-administrador/automacao/chat-flow/"><small>Anterior</small>ChatFlow (chatbot)</a><a class="proxima" href="/configuracao-administrador/automacao/chat-flow/chat-flow-interacoes-disponiveis/"><small>Próxima</small>Chat Flow - Interações disponíveis</a></nav>
+</main>
+</div>
+</body>
+</html>

@@ -1,0 +1,845 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Agentes de IA · Conzap</title>
+<link rel="stylesheet" href="/static/style.css">
+<style>:root{--marca:#3f51b5}</style>
+<script src="/static/busca.js" defer></script>
+</head>
+<body>
+<header class="topo">
+<input type="checkbox" id="menu-abrir" class="menu-abrir" aria-label="Abrir o menu">
+<label for="menu-abrir" class="menu-botao" aria-hidden="true"><span></span><span></span><span></span></label>
+<a class="marca" href="/"><img src="/_marca/logo.png?v=7c3fc467be225fc6" alt=""><span class="marca-nome">Conzap</span></a>
+<div class="busca"><input id="busca" type="search" placeholder="Buscar na ajuda" autocomplete="off" aria-label="Buscar na ajuda"><ul id="busca-resultados" class="busca-resultados" hidden></ul></div>
+</header>
+<div class="corpo">
+<aside class="lateral"><nav class="menu" aria-label="Menu da documentação"><ul><li class="grupo"><details><summary><span>Primeiro acesso</span></summary><ul><li><a href="/primeiro-acesso/primeiro-acesso-ao-sistema/">Primeiro Acesso ao Sistema</a></li><li><a href="/primeiro-acesso/perfil-de-acesso-visao-geral/">Perfil de Acesso: Visão Geral</a></li></ul></details></li><li class="grupo"><details open><summary><span>Configuração do administrador</span></summary><ul><li><a href="/configuracao-administrador/visao-geral-admin/">Visão geral Admin</a></li><li><details><summary><a href="/configuracao-administrador/administracao-painel-admin/">Administração - Painel Admin</a></summary><ul><li><details><summary><a href="/configuracao-administrador/administracao-painel-admin/canais-de-comunicacao/">Canais de comunicação</a></summary><ul><li><details><summary><a href="/configuracao-administrador/administracao-painel-admin/canais-de-comunicacao/como-conectar-um-canal-sessao-numero/">Como conectar um canal (sessão/número)</a></summary><ul><li><a href="/configuracao-administrador/administracao-painel-admin/canais-de-comunicacao/como-conectar-um-canal-sessao-numero/distribuicao-automatica-de-atendimentos/">Distribuição Automática de Atendimentos</a></li></ul></details></li><li><a href="/configuracao-administrador/administracao-painel-admin/canais-de-comunicacao/whatsapp-oficial-oauth-app-sistema-com-coexistencia/">WhatsApp Oficial OAuth APP Conzap com coexistência</a></li><li><details><summary><a href="/configuracao-administrador/administracao-painel-admin/canais-de-comunicacao/modo-hibrido-como-conectar/">Modo híbrido - Como conectar</a></summary><ul><li><a href="/configuracao-administrador/administracao-painel-admin/canais-de-comunicacao/modo-hibrido-como-conectar/cobrancas-da-meta-outubro-2026/">Cobranças da Meta — Outubro 2026</a></li></ul></details></li><li><a href="/configuracao-administrador/administracao-painel-admin/canais-de-comunicacao/instagram-e-facebook-messenger-via-oauth-login/">Instagram e Facebook Messenger via OAuth (login)</a></li><li><a href="/configuracao-administrador/administracao-painel-admin/canais-de-comunicacao/whatsapp-oficial-via-api-cloud-waba/">Whatsapp Oficial via API Cloud WABA</a></li><li><a href="/configuracao-administrador/administracao-painel-admin/canais-de-comunicacao/canal-whatsapp-baileys/">Canal whatsapp Baileys</a></li><li><a href="/configuracao-administrador/administracao-painel-admin/canais-de-comunicacao/canal-whatsapp-zapo/">Canal whatsapp ZAPO</a></li><li><a href="/configuracao-administrador/administracao-painel-admin/canais-de-comunicacao/canal-whatsapp-webjs/">Canal whatsApp WebJs</a></li><li><details><summary><a href="/configuracao-administrador/administracao-painel-admin/canais-de-comunicacao/canal-evolution-api-nao-oficial/">Canal Evolution API (Não Oficial)</a></summary><ul><li><a href="/configuracao-administrador/administracao-painel-admin/canais-de-comunicacao/canal-evolution-api-nao-oficial/instalacao-evolution-api/">Instalação: Evolution API</a></li></ul></details></li><li><details><summary><a href="/configuracao-administrador/administracao-painel-admin/canais-de-comunicacao/canal-whatsapp-wuzapi-meow-api/">Canal whatsapp WUZAPI Meow API</a></summary><ul><li><a href="/configuracao-administrador/administracao-painel-admin/canais-de-comunicacao/canal-whatsapp-wuzapi-meow-api/instalacao-wuzapi-meow/">Instalação: Wuzapi (Meow)</a></li></ul></details></li><li><a href="/configuracao-administrador/administracao-painel-admin/canais-de-comunicacao/canal-whatsapp-z-api/">Canal whatsapp Z-API</a></li><li><a href="/configuracao-administrador/administracao-painel-admin/canais-de-comunicacao/canal-whatsapp-uazapi/">Canal whatsapp Uazapi</a></li><li><a href="/configuracao-administrador/administracao-painel-admin/canais-de-comunicacao/canal-dialog360-bsp/">Canal Dialog360 (BSP)</a></li><li><a href="/configuracao-administrador/administracao-painel-admin/canais-de-comunicacao/canal-gupshup-bsp/">Canal Gupshup (BSP)</a></li><li><a href="/configuracao-administrador/administracao-painel-admin/canais-de-comunicacao/telegram/">Telegram</a></li><li><a href="/configuracao-administrador/administracao-painel-admin/canais-de-comunicacao/webmail-gmail/">Webmail (Gmail)</a></li><li><a href="/configuracao-administrador/administracao-painel-admin/canais-de-comunicacao/e-mail-imap-smtp/">E-mail (IMAP/SMTP)</a></li><li><a href="/configuracao-administrador/administracao-painel-admin/canais-de-comunicacao/webchat/">Webchat</a></li><li><a href="/configuracao-administrador/administracao-painel-admin/canais-de-comunicacao/hub-notificame-face-insta-webchat-e-email/">Hub NotificaMe (Face, Insta, WebChat e Email)</a></li><li><a href="/configuracao-administrador/administracao-painel-admin/canais-de-comunicacao/canal-mercado-livre/">Canal Mercado Livre</a></li><li><a href="/configuracao-administrador/administracao-painel-admin/canais-de-comunicacao/canal-olx/">Canal OLX</a></li><li><a href="/configuracao-administrador/administracao-painel-admin/canais-de-comunicacao/canal-linkedin/">Canal LinkedIn</a></li><li><a href="/configuracao-administrador/administracao-painel-admin/canais-de-comunicacao/canal-youtube/">Canal Youtube</a></li><li><a href="/configuracao-administrador/administracao-painel-admin/canais-de-comunicacao/canal-tiktok/">Canal Tiktok</a></li><li><a href="/configuracao-administrador/administracao-painel-admin/canais-de-comunicacao/canal-woocommerce/">Canal WooCommerce</a></li></ul></details></li><li><a href="/configuracao-administrador/administracao-painel-admin/equipes/">Equipes</a></li><li><details><summary><a href="/configuracao-administrador/administracao-painel-admin/usuarios/">Usuários</a></summary><ul><li><a href="/configuracao-administrador/administracao-painel-admin/usuarios/perfis-de-acesso/">Perfil Personalizado</a></li></ul></details></li></ul></details></li><li><details open><summary><a href="/configuracao-administrador/automacao/">Automação</a></summary><ul><li><a href="/configuracao-administrador/automacao/agendamentos/">Agendamentos</a></li><li><a href="/configuracao-administrador/automacao/agentes-de-ia/" class="atual" aria-current="page">Agentes de IA</a></li><li><a href="/configuracao-administrador/automacao/aniversarios/">Aniversários</a></li><li><details><summary><a href="/configuracao-administrador/automacao/chat-flow/">ChatFlow (chatbot)</a></summary><ul><li><a href="/configuracao-administrador/automacao/chat-flow/chat-flow-boas-praticas-e-solucao-de-problemas/">Chat Flow - Boas práticas e solução de problemas</a></li><li><a href="/configuracao-administrador/automacao/chat-flow/chat-flow-interacoes-disponiveis/">Chat Flow - Interações disponíveis</a></li><li><a href="/configuracao-administrador/automacao/chat-flow/chat-flow-configuracoes-do-fluxo/">Chat Flow - Configurações do Fluxo</a></li><li><a href="/configuracao-administrador/automacao/chat-flow/chat-flow-exemplo-menu-departamentos/">Chat Flow - Exemplo: Menu Departamentos</a></li><li><a href="/configuracao-administrador/automacao/chat-flow/chat-flow-exemplo-qualificacao-de-lead-com-captura-de-dados/">Chat Flow - Exemplo: Qualificação de lead com captura de dados</a></li><li><a href="/configuracao-administrador/automacao/chat-flow/chat-flow-exemplo-fluxo-com-horario-de-atendimento/">Chat Flow - Exemplo: Fluxo com horário de atendimento</a></li><li><a href="/configuracao-administrador/automacao/chat-flow/chatbot-com-fila-sequencial-para-novos-atendimentos/">Chatbot com Fila Sequencial para Novos Atendimentos</a></li><li><a href="/configuracao-administrador/automacao/chat-flow/chat-flow-exemplo-multiplos-horarios-e-captura-de-nome/">Chat Flow - Exemplo: Múltiplos horários e captura de nome</a></li><li><a href="/configuracao-administrador/automacao/chat-flow/distribuicao-sequencial-chatflow/">Distribuição sequencial ChatFlow</a></li></ul></details></li><li><a href="/configuracao-administrador/automacao/automacao-instagram/">Automação Instagram</a></li></ul></details></li><li><details><summary><a href="/configuracao-administrador/gestao-comercial/">Gestão Comercial</a></summary><ul><li><details><summary><a href="/configuracao-administrador/gestao-comercial/operacao-gestao-comercial/">Operação (Gestão comercial)</a></summary><ul><li><a href="/configuracao-administrador/gestao-comercial/operacao-gestao-comercial/agendamento-publico/">Agendamento Público</a></li><li><a href="/configuracao-administrador/gestao-comercial/operacao-gestao-comercial/catalogo/">Catálogo</a></li><li><a href="/configuracao-administrador/gestao-comercial/operacao-gestao-comercial/cobranca/">Cobrança</a></li><li><a href="/configuracao-administrador/gestao-comercial/operacao-gestao-comercial/etiquetas/">Etiquetas</a></li><li><a href="/configuracao-administrador/gestao-comercial/operacao-gestao-comercial/fechamentos/">Fechamentos</a></li><li><a href="/configuracao-administrador/gestao-comercial/operacao-gestao-comercial/filas/">Filas</a></li><li><a href="/configuracao-administrador/gestao-comercial/operacao-gestao-comercial/horarios-de-atendimento/">Horários de Atendimento</a></li><li><a href="/configuracao-administrador/gestao-comercial/operacao-gestao-comercial/notas/">Notas</a></li><li><a href="/configuracao-administrador/gestao-comercial/operacao-gestao-comercial/nuvemshop/">Nuvemshop</a></li></ul></details></li><li><details><summary><a href="/configuracao-administrador/gestao-comercial/analises-e-registros/">Análises e Registros</a></summary><ul><li><a href="/configuracao-administrador/gestao-comercial/analises-e-registros/avaliacoes/">Avaliações</a></li><li><a href="/configuracao-administrador/gestao-comercial/analises-e-registros/log-ligacoes/">Log Ligações</a></li><li><a href="/configuracao-administrador/gestao-comercial/analises-e-registros/painel-de-atendimentos/">Painel de Atendimentos</a></li><li><a href="/configuracao-administrador/gestao-comercial/analises-e-registros/protocolos/">Protocolos</a></li><li><a href="/configuracao-administrador/gestao-comercial/analises-e-registros/relatorios/">Relatórios</a></li><li><a href="/configuracao-administrador/gestao-comercial/analises-e-registros/wavoip/">WaVoIP - Gestão comercial</a></li></ul></details></li></ul></details></li><li><details><summary><a href="/configuracao-administrador/configuracao/">Configuração Admin</a></summary><ul><li><a href="/configuracao-administrador/configuracao/api/">API - Configurações</a></li><li><a href="/configuracao-administrador/configuracao/creditos-de-ia/">Créditos de IA</a></li><li><details><summary><a href="/configuracao-administrador/configuracao/integracoes-meta/">Integrações Meta</a></summary><ul><li><a href="/configuracao-administrador/configuracao/integracoes-meta/login-oauth-contas-meta-configuracoes/">Login / OAuth — Contas Meta (Configurações)</a></li><li><a href="/configuracao-administrador/configuracao/integracoes-meta/whatsapp-contas-meta/">WhatsApp — Contas Meta</a></li><li><a href="/configuracao-administrador/configuracao/integracoes-meta/instagram-contas-meta/">Instagram — Contas Meta</a></li><li><a href="/configuracao-administrador/configuracao/integracoes-meta/facebook-contas-meta/">Facebook — Contas Meta</a></li><li><a href="/configuracao-administrador/configuracao/integracoes-meta/configuracoes-integracoes-meta/">Configurações — Integrações Meta</a></li><li><a href="/configuracao-administrador/configuracao/integracoes-meta/templates-integracoes-meta/">Templates — Integrações Meta</a></li></ul></details></li><li><a href="/configuracao-administrador/configuracao/log-auditoria-admin/">Log auditoria (admin)</a></li></ul></details></li><li><details><summary><a href="/configuracao-administrador/configuracoes-painel-admin/">Configurações Painel Admin</a></summary><ul><li><details><summary><a href="/configuracao-administrador/configuracoes-painel-admin/configuracoes-gerais/">Configurações Gerais</a></summary><ul><li><a href="/configuracao-administrador/configuracoes-painel-admin/configuracoes-gerais/smtp/">SMTP</a></li><li><a href="/configuracao-administrador/configuracoes-painel-admin/configuracoes-gerais/autenticacao-em-2-fatores/">Autenticação em 2 Fatores</a></li><li><a href="/configuracao-administrador/configuracoes-painel-admin/configuracoes-gerais/importar-historico-de-conversas/">Importar histórico de conversas</a></li><li><a href="/configuracao-administrador/configuracoes-painel-admin/configuracoes-gerais/visibilidade-de-tickets-para-usuarios-atendentes/">Visibilidade de Tickets para usuários (atendentes)</a></li><li><a href="/configuracao-administrador/configuracoes-painel-admin/configuracoes-gerais/transbordo-de-mensagem-processo-de-selecao/">Transbordo de mensagem (processo de seleção)</a></li><li><a href="/configuracao-administrador/configuracoes-painel-admin/configuracoes-gerais/tipo-de-listagem-de-mensagens/">Tipo de Listagem de Mensagens</a></li><li><a href="/configuracao-administrador/configuracoes-painel-admin/configuracoes-gerais/carencia-pos-atendimento/">Carência pós-atendimento</a></li></ul></details></li><li><details><summary><a href="/configuracao-administrador/configuracoes-painel-admin/bots-e-ia/">Bots e IA</a></summary><ul><li><a href="/configuracao-administrador/configuracoes-painel-admin/bots-e-ia/copiloto-de-ia/">Copiloto de IA</a></li></ul></details></li><li><details><summary><a href="/configuracao-administrador/configuracoes-painel-admin/integracoes/">Integrações</a></summary><ul><li><a href="/configuracao-administrador/configuracoes-painel-admin/integracoes/bsp-dialog360-e-gupshup/">BSP: Dialog360 e Gupshup</a></li><li><a href="/configuracao-administrador/configuracoes-painel-admin/integracoes/rastreamento-de-conversoes/">Rastreamento de Conversão Meta Ads</a></li><li><a href="/configuracao-administrador/configuracoes-painel-admin/integracoes/habilitar-webhooks/">Habilitar Webhooks</a></li><li><a href="/configuracao-administrador/configuracoes-painel-admin/integracoes/habilitar-webchat/">Habilitar Webchat</a></li><li><a href="/configuracao-administrador/configuracoes-painel-admin/integracoes/habilitar-google-calendar/">Habilitar Google Calendar</a></li><li><a href="/configuracao-administrador/configuracoes-painel-admin/integracoes/habilitar-z-api/">Habilitar Z-API</a></li><li><a href="/configuracao-administrador/configuracoes-painel-admin/integracoes/habilitar-uazapi/">Habilitar UazAPI</a></li><li><a href="/configuracao-administrador/configuracoes-painel-admin/integracoes/habilitar-evolution/">Habilitar Evolution</a></li><li><a href="/configuracao-administrador/configuracoes-painel-admin/integracoes/habilitar-wuzapi/">Habilitar Wuzapi</a></li><li><a href="/configuracao-administrador/configuracoes-painel-admin/integracoes/habilitar-hub-notificame/">Habilitar Hub NotificaMe</a></li><li><a href="/configuracao-administrador/configuracoes-painel-admin/integracoes/habilitar-rocketchat/">Habilitar Rocketchat</a></li><li><a href="/configuracao-administrador/configuracoes-painel-admin/integracoes/habilitar-sms/">Habilitar SMS</a></li><li><a href="/configuracao-administrador/configuracoes-painel-admin/integracoes/habilitar-groqcloud/">Habilitar GroqCloud</a></li><li><a href="/configuracao-administrador/configuracoes-painel-admin/integracoes/habilitar-vapi/">Habilitar VAPI</a></li></ul></details></li><li><details><summary><a href="/configuracao-administrador/configuracoes-painel-admin/apps-configuracoes/">Apps (Configurações)</a></summary><ul><li><a href="/configuracao-administrador/configuracoes-painel-admin/apps-configuracoes/linkedin-configuracao-apps/">LinkedIn - Configuração Apps</a></li><li><a href="/configuracao-administrador/configuracoes-painel-admin/apps-configuracoes/mercado-livre-configuracao-apps/">Mercado Livre - Configuração Apps</a></li><li><a href="/configuracao-administrador/configuracoes-painel-admin/apps-configuracoes/olx-configuracao-apps/">OLX - Configuração Apps</a></li><li><a href="/configuracao-administrador/configuracoes-painel-admin/apps-configuracoes/rocket.chat-configuracao-apps/">Rocket.chat - Configuração Apps</a></li><li><a href="/configuracao-administrador/configuracoes-painel-admin/apps-configuracoes/tiktok-configuracao-apps/">Tiktok - Configuração Apps</a></li><li><a href="/configuracao-administrador/configuracoes-painel-admin/apps-configuracoes/woocommerce-configuracao-apps/">WooCommerce - Configuração Apps</a></li><li><a href="/configuracao-administrador/configuracoes-painel-admin/apps-configuracoes/nuvemshop-configuracoes-apps/">Nuvemshop - Configurações Apps</a></li><li><a href="/configuracao-administrador/configuracoes-painel-admin/apps-configuracoes/google-configuracao-apps/">Google - Configuração Apps</a></li><li><a href="/configuracao-administrador/configuracoes-painel-admin/apps-configuracoes/youtube-configuracao-apps/">Youtube - Configuração Apps</a></li></ul></details></li><li><details><summary><a href="/configuracao-administrador/configuracoes-painel-admin/sessoes/">Sessões</a></summary><ul><li><a href="/configuracao-administrador/configuracoes-painel-admin/sessoes/listar-sessoes/">Listar Sessões</a></li></ul></details></li><li><details><summary><a href="/configuracao-administrador/configuracoes-painel-admin/crm/">CRM</a></summary><ul><li><a href="/configuracao-administrador/configuracoes-painel-admin/crm/gerenciar-kanban/">Gerenciar Kanban</a></li><li><a href="/configuracao-administrador/configuracoes-painel-admin/crm/demanda/">Demanda</a></li><li><a href="/configuracao-administrador/configuracoes-painel-admin/crm/variaveis/">Variáveis</a></li></ul></details></li></ul></details></li></ul></details></li><li class="grupo"><details><summary><span>Ferramentas do atendimento</span></summary><ul><li><details><summary><a href="/ferramentas-do-atendimento/home-e-dashboard/">Home e Dashboard</a></summary><ul><li><a href="/ferramentas-do-atendimento/home-e-dashboard/home/">Home</a></li><li><a href="/ferramentas-do-atendimento/home-e-dashboard/dashboard/">Dashboard</a></li><li><a href="/ferramentas-do-atendimento/home-e-dashboard/barra-de-ferramenta-geral/">Barra de ferramenta geral</a></li></ul></details></li><li><details><summary><a href="/ferramentas-do-atendimento/atendimento/">Atendimento</a></summary><ul><li><details><summary><a href="/ferramentas-do-atendimento/atendimento/tela-de-atendimento/">Tela de Atendimento</a></summary><ul><li><a href="/ferramentas-do-atendimento/atendimento/tela-de-atendimento/menu-dos-atendimentos/">Menu dos atendimentos</a></li><li><a href="/ferramentas-do-atendimento/atendimento/tela-de-atendimento/barra-de-mensagem/">Barra de Mensagem</a></li><li><a href="/ferramentas-do-atendimento/atendimento/tela-de-atendimento/acesso-rapido-atendimento/">Acesso Rápido - Atendimento</a></li><li><a href="/ferramentas-do-atendimento/atendimento/tela-de-atendimento/detalhes-do-contato/">Detalhes do contato</a></li><li><a href="/ferramentas-do-atendimento/atendimento/tela-de-atendimento/atendimento-waba-api-oficial/">Atendimento WABA (Api Oficial)</a></li><li><a href="/ferramentas-do-atendimento/atendimento/tela-de-atendimento/tipos-de-arquivos-suportados-para-envio/">Tipos de Arquivos Suportados para Envio</a></li><li><a href="/ferramentas-do-atendimento/atendimento/tela-de-atendimento/visualizacao-de-grupos/">Visualização de grupos</a></li></ul></details></li><li><a href="/ferramentas-do-atendimento/atendimento/chat-privado/">Chat Privado</a></li><li><details><summary><a href="/ferramentas-do-atendimento/atendimento/contatos/">Contatos</a></summary><ul><li><a href="/ferramentas-do-atendimento/atendimento/contatos/restricao-de-acesso-a-contatos/">Restrição de Acesso a Contatos</a></li></ul></details></li></ul></details></li><li><details><summary><a href="/ferramentas-do-atendimento/comunicacao-e-marketing/">Comunicação e marketing</a></summary><ul><li><a href="/ferramentas-do-atendimento/comunicacao-e-marketing/campanhas-disparo-em-massa/">Campanhas (Disparo em Massa)</a></li><li><a href="/ferramentas-do-atendimento/comunicacao-e-marketing/e-mail-marketing/">E-mail Marketing</a></li><li><details><summary><a href="/ferramentas-do-atendimento/comunicacao-e-marketing/envio-em-massa/">Envio em Massa</a></summary><ul><li><a href="/ferramentas-do-atendimento/comunicacao-e-marketing/envio-em-massa/envio-em-massa-template-api-oficial/">Envio em Massa - Template API Oficial</a></li><li><a href="/ferramentas-do-atendimento/comunicacao-e-marketing/envio-em-massa/envio-em-massa-template-variavel-api-oficial/">Envio em Massa - Template Variável API Oficial</a></li><li><a href="/ferramentas-do-atendimento/comunicacao-e-marketing/envio-em-massa/envio-em-massa-texto/">Envio em massa - Texto</a></li><li><a href="/ferramentas-do-atendimento/comunicacao-e-marketing/envio-em-massa/envio-em-massa-texto-variavel/">Envio em massa - Texto Variável</a></li><li><a href="/ferramentas-do-atendimento/comunicacao-e-marketing/envio-em-massa/envio-em-massa-wavoip/">Envio em Massa - Wavoip</a></li><li><a href="/ferramentas-do-atendimento/comunicacao-e-marketing/envio-em-massa/envio-em-massa-sms/">Envio em massa - SMS</a></li><li><a href="/ferramentas-do-atendimento/comunicacao-e-marketing/envio-em-massa/envio-em-massa-relatorio/">Envio em massa - Relatório</a></li></ul></details></li><li><a href="/ferramentas-do-atendimento/comunicacao-e-marketing/galeria/">Galeria</a></li><li><a href="/ferramentas-do-atendimento/comunicacao-e-marketing/eventos-do-google-calendar/">Eventos do Google Calendar</a></li><li><a href="/ferramentas-do-atendimento/comunicacao-e-marketing/gestao-de-grupos/">Gestão de grupos</a></li><li><details><summary><a href="/ferramentas-do-atendimento/comunicacao-e-marketing/mensagens-rapidas/">Mensagens Rápidas</a></summary><ul><li><a href="/ferramentas-do-atendimento/comunicacao-e-marketing/mensagens-rapidas/como-remover-mensagens-rapidas-de-usuarios-excluidos/">Como remover mensagens rápidas de usuários excluídos</a></li></ul></details></li><li><details><summary><a href="/ferramentas-do-atendimento/comunicacao-e-marketing/redes-sociais-comentarios/">Redes Sociais - Comentários</a></summary><ul><li><a href="/ferramentas-do-atendimento/comunicacao-e-marketing/redes-sociais-comentarios/comentarios-e-posts-facebook/">Comentários e Posts Facebook</a></li><li><a href="/ferramentas-do-atendimento/comunicacao-e-marketing/redes-sociais-comentarios/comentarios-e-posts-instagram/">Comentários e Posts Instagram</a></li><li><a href="/ferramentas-do-atendimento/comunicacao-e-marketing/redes-sociais-comentarios/comentarios-tiktok/">Comentários Tiktok</a></li><li><a href="/ferramentas-do-atendimento/comunicacao-e-marketing/redes-sociais-comentarios/comentarios-youtube/">Comentários Youtube</a></li></ul></details></li></ul></details></li><li><details><summary><a href="/ferramentas-do-atendimento/gestao/">Gestão</a></summary><ul><li><a href="/ferramentas-do-atendimento/gestao/agenda/">Agenda</a></li><li><details><summary><a href="/ferramentas-do-atendimento/gestao/funil-de-vendas/">Funil de vendas</a></summary><ul><li><a href="/ferramentas-do-atendimento/gestao/funil-de-vendas/dashboard-funil-de-vendas/">Dashboard - Funil de Vendas</a></li><li><a href="/ferramentas-do-atendimento/gestao/funil-de-vendas/kanban-funil-de-vendas/">Kanban — Funil de Vendas</a></li><li><a href="/ferramentas-do-atendimento/gestao/funil-de-vendas/pipelines-funil-de-vendas/">Pipelines — Funil de Vendas</a></li><li><a href="/ferramentas-do-atendimento/gestao/funil-de-vendas/calendario-funil-de-vendas/">Calendário - Funil de vendas</a></li><li><a href="/ferramentas-do-atendimento/gestao/funil-de-vendas/acoes-do-pipeline-funil-de-vendas/">Ações do Pipeline -Funil de Vendas</a></li><li><a href="/ferramentas-do-atendimento/gestao/funil-de-vendas/acoes-de-ticket-funil-de-vendas/">Ações de Ticket - Funil de Vendas</a></li></ul></details></li><li><a href="/ferramentas-do-atendimento/gestao/kanban-de-atendimento/">Kanban de atendimento</a></li><li><a href="/ferramentas-do-atendimento/gestao/tarefas/">Tarefas</a></li></ul></details></li><li><a href="/ferramentas-do-atendimento/conta-meu-perfil/">Conta - Meu perfil</a></li></ul></details></li><li class="grupo"><details><summary><span>Ferramentas adicionais e integrações</span></summary><ul><li><a href="/ferramentas-adicionais-e-integracoes/visao-geral-ferramentas-adicionais-e-integracoes/">Visão geral - Ferramentas Adicionais e Integrações</a></li><li><a href="/ferramentas-adicionais-e-integracoes/ligacoes-no-sistema-telefonia-e-voz/">Ligações no Conzap (Telefonia e Voz)</a></li><li><a href="/ferramentas-adicionais-e-integracoes/notificacoes-aplicativo-web-push/">Notificações Aplicativo (web push)</a></li><li><a href="/ferramentas-adicionais-e-integracoes/wavoip-ligacoes-pelo-whatsapp/">Wavoip - Ligações pelo WhatsApp</a></li></ul></details></li><li class="grupo"><details><summary><a href="/api-oficial-waba/">API Oficial do WhatsApp (WABA)</a></summary><ul><li><details><summary><a href="/api-oficial-waba/whatsapp-oficial-cadastro-incorporado-e-coexistencia-com-app-proprio/">Whatsapp Oficial- Cadastro Incorporado e Coexistência com APP próprio</a></summary><ul><li><a href="/api-oficial-waba/whatsapp-oficial-cadastro-incorporado-e-coexistencia-com-app-proprio/como-aprovar-seu-app-da-meta/">Como aprovar seu App da Meta</a></li></ul></details></li><li><a href="/api-oficial-waba/ligacoes-de-voz-na-api-oficial-waba/">Ligações de voz na API Oficial (WABA)</a></li><li><a href="/api-oficial-waba/exemplo-de-fluxo-no-n8n-api-sistema-waba/">Exemplo de fluxo no N8N + API Conzap + WABA</a></li><li><a href="/api-oficial-waba/cobrancas-da-meta-whatsapp-business-platform/">Cobranças da Meta (WhatsApp Business Platform)</a></li></ul></details></li><li class="grupo"><details><summary><a href="/facebook-e-instagram-nativo/">Facebook e Instagram</a></summary><ul><li><a href="/facebook-e-instagram-nativo/canal-instagram-nativo-beta/">Canal Instagram Nativo (BETA)</a></li><li><a href="/facebook-e-instagram-nativo/canal-facebook-messenger-nativo-beta/">Canal Facebook Messenger Nativo (BETA)</a></li><li><a href="/facebook-e-instagram-nativo/bm-do-facebook/">BM do Facebook</a></li></ul></details></li><li class="grupo"><a href="/integrando-apis-externas-evolution-wuzapi-z-api-uazapi/">Outras conexões</a></li><li class="grupo"><a href="/duvidas-frequentes/">Dúvidas frequentes</a></li><li class="grupo"><details><summary><span>Referência da API</span></summary><ul><li><details><summary><a href="/referencia-da-api/">Referência da API</a></summary><ul><li><a href="/referencia-da-api/agendamentos-e-lembretes/">📅 Agendamentos E Lembretes</a></li><li><a href="/referencia-da-api/campanhas/">📣 Campanhas</a></li><li><a href="/referencia-da-api/canais-e-sessoes/">🔌 Canais E Sessões</a></li><li><a href="/referencia-da-api/contatos/">👤 Contatos</a></li><li><a href="/referencia-da-api/crm-pipeline/">🏗️ CRM Pipeline</a></li><li><a href="/referencia-da-api/dashboard/">📊 Dashboard</a></li><li><a href="/referencia-da-api/envio-em-lote/">📤 Envio Em Lote</a></li><li><a href="/referencia-da-api/envio-por-ticket/">🎯 Envio Por Ticket</a></li><li><a href="/referencia-da-api/galeria/">📂 Galeria</a></li><li><a href="/referencia-da-api/grupos-whats-app/">👥 Grupos Whats App</a></li><li><a href="/referencia-da-api/interativo-baileys/">🟢 Interativo Baileys</a></li><li><a href="/referencia-da-api/interativo-zapo/">🟢 Interativo Zapo</a></li><li><a href="/referencia-da-api/interativo-instagram/">📷 Interativo Instagram</a></li><li><a href="/referencia-da-api/interativo-messenger/">💬 Interativo Messenger</a></li><li><a href="/referencia-da-api/interativo-uaz-api/">🟩 Interativo Uaz API</a></li><li><a href="/referencia-da-api/interativo-waba/">🔘 Interativo Waba</a></li><li><a href="/referencia-da-api/kanban-tags-motivos-filas/">🏷️ Kanban / Tags / Motivos / Filas</a></li><li><a href="/referencia-da-api/listagens/">📊 Listagens</a></li><li><a href="/referencia-da-api/listagens-utilitarias/">🔍 Listagens Utilitárias</a></li><li><a href="/referencia-da-api/logs-de-chamadas/">📞 Logs De Chamadas</a></li><li><a href="/referencia-da-api/mensagens/">📨 Mensagens</a></li><li><a href="/referencia-da-api/mensagens-avancadas/">📨 Mensagens Avançadas</a></li><li><a href="/referencia-da-api/mensagens-em-grupo/">👥 Mensagens Em Grupo</a></li><li><a href="/referencia-da-api/oportunidades/">💼 Oportunidades</a></li><li><a href="/referencia-da-api/templates-waba/">📋 Templates WABA</a></li><li><a href="/referencia-da-api/tenant-api/">🏢 Tenant API</a></li><li><a href="/referencia-da-api/tickets/">🎫 Tickets</a></li><li><a href="/referencia-da-api/tickets-extras/">🎫 Tickets Extras</a></li><li><a href="/referencia-da-api/to-do-list/">✅ To Do List</a></li><li><a href="/referencia-da-api/usuarios/">👥 Usuários</a></li><li><a href="/referencia-da-api/models/">Models</a></li></ul></details></li></ul></details></li></ul></nav></aside>
+<main class="conteudo">
+<p class="trilha">Configuração do administrador</p>
+<h1>Agentes de IA</h1>
+
+<p>Os <strong>Agentes de IA</strong> atendem seus clientes automaticamente antes da equipe humana. Cada agente responde com base no conteúdo que você cadastra (a sua base de conhecimento), segue o tom de voz que você definir, pode agir sozinho no funil e nas etiquetas do contato, consultar automações externas, servidores MCP e outros agentes, e transfere a conversa para o destino certo quando o assunto exige um atendente.</p>
+<p>Este artigo mostra como criar um agente do zero ou a partir de um modelo pronto, cadastrar a base de conhecimento, configurar ações e ferramentas, definir o roteamento, conferir tudo no mapa do agente e acompanhar os atendimentos feitos por ele.</p>
+<div class="hint hint-info">
+<p><strong>Pré-requisitos:</strong></p>
+<ul>
+<li>Acesso de <strong>Administrador</strong> na instalação do Conzap.</li>
+<li>Uma <strong>chave de API</strong> de um provedor de IA compatível com o padrão OpenAI (OpenAI, ou serviços como LiteLLM, LocalAI e Ollama). A conta e os créditos do provedor são de responsabilidade do assinante.</li>
+<li>Pelo menos uma <strong>fila</strong> já criada no painel para receber as transferências.</li>
+<li>Se for usar a aba <strong>Ferramentas</strong> para consultar sistemas externos: o <strong>endereço (webhook)</strong> da automação já publicado e pronto para receber requisições.</li>
+<li>Se for usar o bloco <strong>Agenda</strong>: uma página de agendamento já criada no Conzap.</li>
+<li>Se for usar <strong>Servidores MCP</strong>: o endereço do servidor MCP (n8n, Zapier, Make ou outro) e, se ele exigir, os dados de autenticação.</li>
+</ul>
+</div>
+<hr />
+<p><strong>Como funciona</strong></p>
+<p>Depois de ativo e vinculado a um canal (ou a uma interação de Chat Flow), o agente:</p>
+<ul>
+<li>Recebe as mensagens do cliente e responde usando o <strong>tom de voz e as instruções</strong> definidos no perfil.</li>
+<li>Consulta a <strong>base de conhecimento</strong> (artigos e fontes importadas) para montar as respostas.</li>
+<li>Pode <strong>etiquetar o contato</strong>, <strong>movê-lo no funil</strong> ou <strong>criar uma oportunidade no funil</strong> sozinho, no meio da conversa, sem interromper o atendimento.</li>
+<li>Pode <strong>acionar uma automação externa</strong> (webhook) ou uma <strong>ferramenta de um servidor MCP</strong> quando o cliente pede algo que exige consulta, e usar a resposta recebida para responder ao cliente.</li>
+<li>Pode <strong>consultar outro agente de IA</strong> antes de responder (por exemplo, um agente especialista em preços). Quem responde ao cliente continua sendo o agente principal.</li>
+<li>Pode <strong>consultar e reservar horário direto na Agenda</strong> do Conzap e <strong>agendar o envio de uma mensagem para depois</strong>.</li>
+<li>Pode <strong>registrar dados na ficha do contato</strong> com as informações que o cliente informar durante a conversa, e <strong>deixar uma anotação no próprio atendimento</strong>.</li>
+<li>Pode <strong>avisar a equipe</strong> (fila e/ou atendentes específicos) e <strong>parar de atender um contato sozinho</strong> (ação <strong>Parar a IA para este contato</strong>) quando resolve a solicitação sem precisar de um humano — a conversa vai para a <strong>Fila de emergência</strong> e a IA para de responder aquele contato até alguém desbloquear o chatbot no cadastro dele.</li>
+<li><strong>Transfere para a equipe</strong> quando identifica um assunto que precisa de humano, quando o cliente digita a <strong>palavra de saída</strong> ou quando você configurou um destino específico para aquele tema; o destino pode ser uma <strong>fila</strong>, um <strong>atendente</strong>, um <strong>Chat Flow</strong> que assume a conversa na hora ou <strong>outro agente de IA</strong>.</li>
+<li>Ao transferir para um atendente, pode <strong>reservar o cliente com o mesmo destino por um tempo determinado</strong>, para se ele voltar logo depois, a conversa ir direto pra lá sem passar pela IA de novo.</li>
+<li>Ao encerrar sozinho, escolhe um <strong>motivo</strong> entre os que você cadastrou (ou fecha sem motivo, se nenhum estiver configurado).</li>
+<li>Registra um <strong>resumo da conversa</strong> como nota interna no ticket ao transferir (se a opção estiver ligada).</li>
+</ul>
+<div class="hint hint-warning">
+<p><strong>Atenção ao consumo:</strong> cada resposta do agente consome créditos/tokens na conta do provedor de IA (OpenAI, etc.). O custo é cobrado diretamente pelo provedor — monitore o uso no painel dele.</p>
+</div>
+<div class="hint hint-info">
+<p><strong>Novidade:</strong> a tela de Agentes de IA ganhou <strong>Modelos prontos</strong> (cria um agente pronto em poucos cliques), <strong>Servidores MCP</strong> (conecta ferramentas de n8n, Zapier, Make e outros) e o <strong>Mapa do agente</strong> (visão de tudo o que foi montado). Na aba <strong>Ferramentas</strong> entrou o bloco <strong>Consultar outros agentes</strong>, e no <strong>Roteamento</strong> os destinos agora também podem ser um <strong>Atendente</strong> ou <strong>Outro agente de IA</strong>.</p>
+</div>
+<hr />
+<h3>Etapa 1: Abrir a tela de Agentes de IA</h3>
+<figure><img src="/assets/6cb7361ce9cacb76ac48.png" alt="" loading="lazy" /></figure>
+<ol>
+<li>No menu lateral, abra o grupo <strong>Automação</strong>.</li>
+<li>Clique em <strong>Agentes de IA</strong>.</li>
+</ol>
+<p>A tela lista os agentes já criados. Cada cartão mostra o nome, a descrição e o status (<strong>Ativo</strong> ou <strong>Inativo</strong>), além dos botões:</p>
+<table>
+<thead>
+<tr>
+<th>Botão</th>
+<th>O que faz</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Mapa</strong></td>
+<td>Abre o mapa do agente, uma visão só de leitura de tudo o que foi montado (ver Etapa 9).</td>
+</tr>
+<tr>
+<td><strong>Duplicar</strong> (ícone de cópia)</td>
+<td>Cria uma cópia do agente, útil para montar uma variação sem começar do zero.</td>
+</tr>
+<tr>
+<td><strong>Editar</strong> (lápis)</td>
+<td>Abre o agente para alteração.</td>
+</tr>
+<tr>
+<td><strong>Excluir</strong> (lixeira)</td>
+<td>Remove o agente.</td>
+</tr>
+</tbody>
+</table>
+<p>No canto superior direito ficam três botões:</p>
+<ul>
+<li><strong>Servidores MCP:</strong> cadastra servidores MCP que os agentes podem usar (ver Etapa 7).</li>
+</ul>
+<figure><img src="/assets/f54227468025b2258736.png" alt="" loading="lazy" width="286" /></figure>
+<ul>
+<li><strong>Modelos prontos:</strong> cria um agente a partir de um modelo (ver a seguir).</li>
+</ul>
+<figure><img src="/assets/a389e7a7011a467aa055.png" alt="" loading="lazy" width="286" /></figure>
+<ul>
+<li><strong>Novo Agente:</strong> cria um agente do zero.</li>
+</ul>
+<p>Para criar do zero, clique em <strong>Novo Agente</strong>.</p>
+<p>A janela <strong>Novo Agente de IA</strong> tem seis abas: <strong>Perfil</strong>, <strong>Provedor</strong>, <strong>Conhecimento</strong>, <strong>Roteamento</strong>, <strong>Ações</strong> e <strong>Ferramentas</strong>.</p>
+<div class="hint hint-info">
+<p>As abas <strong>Conhecimento</strong>, <strong>Roteamento</strong>, <strong>Ações</strong> e <strong>Ferramentas</strong> ficam bloqueadas até você salvar o agente pela primeira vez. Preencha <strong>Perfil</strong> e <strong>Provedor</strong>, clique em <strong>Salvar</strong> e reabra o agente em <strong>Editar</strong> para completar o restante.</p>
+</div>
+<p><strong>Atalho: criar a partir de um modelo pronto</strong></p>
+<p>Em vez de começar do zero, você pode partir de um modelo com instruções e perguntas de exemplo já montadas.</p>
+<ol>
+<li>Clique em <strong>Modelos prontos</strong>.</li>
+<li>Na aba <strong>Um agente</strong>, escolha o modelo e clique em <strong>Continuar</strong>:</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Modelo</th>
+<th>Para quê</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Recepção</strong></td>
+<td>Dá as boas-vindas, entende o que o cliente precisa e encaminha para o setor certo.</td>
+</tr>
+<tr>
+<td><strong>Vendas</strong></td>
+<td>Apresenta produtos e serviços, tira dúvidas de compra e deixa o cliente pronto para fechar.</td>
+</tr>
+<tr>
+<td><strong>Suporte</strong></td>
+<td>Ajuda a resolver dúvidas e problemas com produtos ou serviços, passo a passo.</td>
+</tr>
+<tr>
+<td><strong>Financeiro</strong></td>
+<td>Esclarece dúvidas sobre boletos, pagamentos, faturas e segunda via.</td>
+</tr>
+<tr>
+<td><strong>Agendamento</strong></td>
+<td>Ajuda o cliente a marcar, remarcar ou cancelar horários.</td>
+</tr>
+<tr>
+<td><strong>Pós-venda</strong></td>
+<td>Acompanha pedidos, cuida de trocas e devoluções e ouve a opinião do cliente.</td>
+</tr>
+</tbody>
+</table>
+<ol start="3">
+<li>Preencha:</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Campo</th>
+<th>O que preencher</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Nome da empresa</strong> <em>(obrigatório)</em></td>
+<td>Aparece nas instruções e nas perguntas de exemplo. Dá para mudar depois no editor.</td>
+</tr>
+<tr>
+<td><strong>Conexão de IA</strong></td>
+<td><strong>Mesma conexão de outro agente:</strong> usa a mesma chave, endereço e modelo de um agente que você já tem (a chave não é exibida). <strong>Informar a chave:</strong> cadastra uma chave nova.</td>
+</tr>
+<tr>
+<td><strong>Fila de emergência</strong> <em>(obrigatório)</em></td>
+<td>Se a IA falhar (inclusive por chave inválida ou sem crédito), a conversa vai para esta fila em vez de ficar sem resposta, com uma nota no ticket explicando o motivo.</td>
+</tr>
+</tbody>
+</table>
+<ol start="4">
+<li>Clique em <strong>Criar</strong>.</li>
+</ol>
+<div class="hint hint-warning">
+<p>As <strong>perguntas de exemplo</strong> do modelo entram <strong>desativadas</strong>. Antes de colocar o agente para atender, abra a aba <strong>Conhecimento</strong>, complete as partes entre colchetes (ex.: <code>[horário de atendimento]</code>) e ative cada uma.</p>
+</div>
+<p>Depois de criado, o agente pode ser ajustado normalmente pelas Etapas 2 a 8.</p>
+<hr />
+<h3>Etapa 2: Preencher o Perfil</h3>
+<p>Na aba <strong>Perfil</strong>, defina a identidade e o comportamento do agente:</p>
+<table>
+<thead>
+<tr>
+<th>Campo</th>
+<th>O que preencher</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Nome</strong> <em>(obrigatório)</em></td>
+<td>Nome interno do agente (ex: "Pré-atendimento Comercial").</td>
+</tr>
+<tr>
+<td><strong>Ativo</strong></td>
+<td>Liga ou desliga o agente. Deixe desligado enquanto configura.</td>
+</tr>
+<tr>
+<td><strong>Descrição</strong></td>
+<td>Texto curto para a equipe saber para que serve este agente.</td>
+</tr>
+<tr>
+<td><strong>Tom de voz e instruções</strong></td>
+<td>Descreva a personalidade, o que o agente pode e não pode dizer e como tratar o cliente. Ex: <em>"Você é o atendente virtual de um pet shop. Seja simpático, use linguagem simples e responda dúvidas sobre produtos e serviços."</em></td>
+</tr>
+<tr>
+<td><strong>Palavra de saída</strong></td>
+<td>Palavra que, digitada <strong>exatamente</strong> pelo cliente, faz o agente parar e mandar a conversa para a equipe (ex: <code>atendente</code>).</td>
+</tr>
+</tbody>
+</table>
+<figure><img src="/assets/ae99bb901a3de1febfd3.png" alt="" loading="lazy" width="375" /></figure>
+<hr />
+<h3>Etapa 3: Configurar o Provedor de IA</h3>
+<p>Na aba <strong>Provedor</strong>, informe as credenciais do modelo de linguagem e ajuste o comportamento do modelo:</p>
+<table>
+<thead>
+<tr>
+<th>Campo</th>
+<th>O que preencher</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Chave da IA</strong> <em>(obrigatório)</em></td>
+<td>A chave de API do provedor (formato <code>sk-...</code>). Fica guardada com segurança no servidor. Ao editar um agente já salvo, o campo mostra "Chave atual mantida" — só preencha para trocar.</td>
+</tr>
+<tr>
+<td><strong>URL Base da API (OpenAI)</strong></td>
+<td>Deixe <strong>em branco</strong> para usar a OpenAI oficial. Para LiteLLM, LocalAI ou Ollama, informe a URL completa <strong>incluindo <code>/v1</code></strong>.</td>
+</tr>
+<tr>
+<td><strong>Modelo</strong></td>
+<td>Identificação técnica do modelo que responderá (ex: <code>gpt-4o-mini</code>).</td>
+</tr>
+<tr>
+<td><strong>Mensagens lembradas</strong></td>
+<td>Quantas mensagens anteriores da conversa o agente considera em cada resposta. Padrão: <code>20</code>.</td>
+</tr>
+<tr>
+<td><strong>Criatividade</strong></td>
+<td>Controla a variação das respostas. <code>0</code> deixa as respostas mais previsíveis; valores maiores tornam as respostas mais variadas.</td>
+</tr>
+</tbody>
+</table>
+<div class="hint hint-info">
+<p>Para gerar a chave da OpenAI, acesse <code>platform.openai.com</code>, vá em <em>API Keys</em> e crie uma nova. Use o nome de modelo exatamente como o provedor documenta.</p>
+</div>
+<p>Clique em <strong>Salvar</strong>. O agente aparece na lista como <strong>Inativo</strong>.</p>
+<figure><img src="/assets/56c47aa6d8d108462434.png" alt="" loading="lazy" width="375" /></figure>
+<hr />
+<h3>Etapa 4: Montar a base de conhecimento</h3>
+<p>Reabra o agente em <strong>Editar</strong> e vá até a aba <strong>Conhecimento</strong>.</p>
+<ol>
+<li>Ative <strong>Usar base de conhecimento</strong>. Com ela ligada, o agente responde usando os artigos e fontes abaixo como fonte principal.</li>
+<li><em>(Opcional)</em> Ative <strong>Busca inteligente</strong> para o agente entender sinônimos e o sentido da pergunta, não só as palavras exatas. Essa busca usa a mesma chave de IA do agente.</li>
+</ol>
+<figure><img src="/assets/83ad46f6876fd6da6af1.png" alt="" loading="lazy" width="375" /></figure>
+<p><strong>Adicionar artigos</strong></p>
+<ol>
+<li>Clique em <strong>Adicionar artigo</strong>.</li>
+<li>Preencha o <strong>Título</strong> e o <strong>Conteúdo</strong> <em>(obrigatório)</em> — escreva a informação como você explicaria ao cliente.</li>
+<li>Deixe o artigo <strong>Ativo</strong> e clique em <strong>Salvar</strong>.</li>
+<li>Repita para cada dúvida frequente ou informação do negócio.</li>
+</ol>
+<figure><img src="/assets/abb84888c1972bd99351.png" alt="" loading="lazy" width="375" /></figure>
+<p><strong>Importar fontes prontas</strong></p>
+<p>No bloco <strong>Fontes importadas</strong> você aproveita conteúdo que já existe:</p>
+<ul>
+<li><strong>Adicionar documento</strong> — PDF, DOCX, XLSX, CSV ou TXT, até <strong>10 MB</strong>. O texto do arquivo é lido e indexado; documentos digitalizados (imagem, sem texto) <strong>não</strong> são aceitos.</li>
+<li><strong>Adicionar link</strong> — uma página do seu site.</li>
+<li><strong>Importar FAQ (CSV)</strong> — uma planilha de perguntas e respostas.</li>
+</ul>
+<p>Clique em <strong>Salvar</strong>.</p>
+<hr />
+<h3><strong>Etapa 5: Definir o Roteamento</strong></h3>
+<p>Na aba <strong>Roteamento</strong>, você diz para onde a IA encaminha cada assunto.</p>
+<ol>
+<li>Ative <strong>Transferência inteligente</strong> para a IA identificar o assunto da conversa e transferir para o destino certo no momento adequado.</li>
+<li>Clique em <strong>Adicionar destino</strong> e preencha, para cada destino:</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Campo</th>
+<th>O que preencher</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Rótulo</strong> <em>(obrigatório)</em></td>
+<td>Nome do destino (ex: "Financeiro").</td>
+</tr>
+<tr>
+<td><strong>Tipo</strong></td>
+<td><strong>Fila</strong>, <strong>Atendente</strong>, <strong>Fluxo</strong> ou <strong>Outro agente de IA</strong>.</td>
+</tr>
+<tr>
+<td><strong>Fila de destino</strong> <em>(obrigatório se Tipo = Fila)</em></td>
+<td>A fila que receberá a conversa.</td>
+</tr>
+<tr>
+<td><strong>Atendente</strong> <em>(obrigatório se Tipo = Atendente)</em></td>
+<td>O atendente que receberá a conversa.</td>
+</tr>
+<tr>
+<td><strong>Fluxo</strong> <em>(obrigatório se Tipo = Fluxo)</em></td>
+<td>O Chat Flow que assume a conversa, começando na hora. Nesse tipo de destino a IA <strong>não envia mensagem de despedida</strong>.</td>
+</tr>
+<tr>
+<td><strong>Agente de IA</strong> <em>(obrigatório se Tipo = Outro agente de IA)</em></td>
+<td>O agente que assume a conversa a partir daí. A opção só fica disponível quando existe pelo menos outro agente criado.</td>
+</tr>
+<tr>
+<td><strong>Quando transferir</strong> <em>(obrigatório)</em></td>
+<td>Explique em que situação a conversa vai para cá. A IA lê essa descrição para decidir. Ex: <em>"pagamentos, boletos, notas fiscais e cobranças"</em>.</td>
+</tr>
+<tr>
+<td><strong>Mensagem ao transferir</strong> <em>(opcional)</em></td>
+<td>Mensagem enviada ao cliente só depois que a transferência para este destino acontece de verdade, nos casos em que o agente não escreve mais nada.</td>
+</tr>
+</tbody>
+</table>
+<ol start="3">
+<li>Adicione quantos destinos precisar.</li>
+<li>Mantenha <strong>Resumo automático na transferência</strong> ligado para o agente registrar um resumo da conversa como <strong>nota interna</strong> para a equipe.</li>
+<li>Em <strong>Mensagem padrão ao transferir</strong>, escreva a mensagem usada para os destinos que não têm mensagem própria (ex.: <em>"Vou te passar para a nossa equipe. Só um instante!"</em>). Evita que o cliente fique sem resposta na hora da transferência.</li>
+<li>Em <strong>Fila de emergência</strong>, escolha a fila que recebe a conversa <strong>se a IA falhar</strong>, inclusive por chave inválida ou sem crédito no provedor. Em vez de o cliente ficar sem resposta, a conversa vai para essa fila com uma <strong>nota no ticket explicando o motivo</strong> da falha.</li>
+</ol>
+<p><strong>Ao encerrar</strong></p>
+<p>Defina os motivos que o agente pode escolher ao usar a ação <strong>Parar a IA para este contato</strong> (aba <strong>Ações</strong> — ver Etapa 6), que envia a conversa para a <strong>Fila de emergência</strong> e bloqueia a IA para aquele contato.</p>
+<p>Em <strong>Motivos que a IA pode escolher</strong>, aparecem as <strong>demandas</strong> já cadastradas no painel (ex.: "Venda fechada", "Sem resposta", "Avaliação agendada"). Marque a caixa de cada motivo que a IA pode usar.</p>
+<div class="hint hint-info">
+<p>Os motivos não são criados aqui. Para incluir um motivo novo, cadastre-o primeiro como demanda. Veja Demanda.</p>
+</div>
+<div class="hint hint-info">
+<p>Ao encerrar o atendimento, a IA escolhe um destes motivos. Sem nenhum selecionado, o atendimento fecha <strong>sem motivo</strong>.</p>
+</div>
+<p><strong>Depois de transferir para um atendente</strong></p>
+<p>Configure se, quando o cliente voltar logo depois de ser atendido, a conversa deve ir direto para o mesmo lugar — sem passar pela IA de novo.</p>
+<ol>
+<li>Ative <strong>Reservar o cliente por um tempo</strong>.</li>
+<li>Em <strong>Prazo</strong>, defina o número e a unidade (ex: <code>1</code> <strong>Horas</strong>).</li>
+<li>Em <strong>Para onde vai</strong>, escolha o destino: <strong>Último atendente</strong>, <strong>Quem encerrou</strong>, <strong>Uma fila</strong>, <strong>Um atendente</strong> ou <strong>Um fluxo</strong>.</li>
+</ol>
+<div class="hint hint-info">
+<p>Se o atendente encerrar e o cliente voltar dentro do prazo definido, a conversa vai direto para o destino escolhido, sem passar pela IA.</p>
+</div>
+<p>Clique em <strong>Salvar</strong>.</p>
+<hr />
+<h3><strong>Etapa 6: Configurar Ações</strong></h3>
+<p>Na aba <strong>Ações</strong>, você define o que o agente pode fazer durante a conversa além de responder: mexer no funil e nas etiquetas do contato, criar oportunidade, deixar anotações, avisar a equipe e parar de atender um contato sozinho.</p>
+<p>O agente executa estas ações sozinho durante a conversa, quando a situação descrita em <strong>Quando usar</strong> acontecer.</p>
+<div class="hint hint-info">
+<p><strong>Novidade (v4.0.5.6, 23/09/2026):</strong> a aba <strong>Ações</strong> é nova — antes essas configurações não existiam. O menu <strong>O que fazer</strong> ganhou opções, além de mover no funil e aplicar etiqueta. Devolver a conversa a um Chat Flow e reservar o cliente com o mesmo atendente <strong>não ficam aqui</strong> — são configurados na aba <strong>Roteamento</strong> (ver Etapa 5). Consultar/reservar na Agenda e agendar mensagem também não são "ações" — são blocos da aba <strong>Ferramentas</strong> (ver Etapa 7).</p>
+</div>
+<ol>
+<li>Clique em <strong>Adicionar ação</strong>.</li>
+<li>Em <strong>O que fazer</strong>, escolha o tipo de ação. As opções aparecem agrupadas em dois grupos:</li>
+</ol>
+<ul>
+<li><strong>Qualificação:</strong> Aplicar etiqueta ao contato · Mover o contato no funil · Criar oportunidade</li>
+<li><strong>Equipe:</strong> Anotar no atendimento · Avisar a equipe · Parar a IA para este contato</li>
+</ul>
+<ol start="3">
+<li>Preencha os campos, que mudam de acordo com o que foi escolhido em <strong>O que fazer</strong>:</li>
+</ol>
+<p><strong>Aplicar etiqueta ao contato</strong></p>
+<table>
+<thead>
+<tr>
+<th>Campo</th>
+<th>O que preencher</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Destino</strong> <em>(obrigatório)</em></td>
+<td>A etiqueta que será aplicada ao contato.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Mover o contato no funil</strong></p>
+<table>
+<thead>
+<tr>
+<th>Campo</th>
+<th>O que preencher</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Destino</strong> <em>(obrigatório)</em></td>
+<td>A etapa do funil para onde o contato será movido.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Criar oportunidade</strong></p>
+<table>
+<thead>
+<tr>
+<th>Campo</th>
+<th>O que preencher</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Funil</strong> <em>(obrigatório)</em></td>
+<td>O funil onde a oportunidade será criada.</td>
+</tr>
+<tr>
+<td><strong>Etapa</strong> <em>(obrigatório)</em></td>
+<td>A etapa inicial da oportunidade dentro do funil escolhido.</td>
+</tr>
+<tr>
+<td><strong>Responsável</strong> <em>(obrigatório)</em></td>
+<td>O usuário dono da oportunidade.</td>
+</tr>
+<tr>
+<td><strong>Nome da oportunidade</strong> <em>(opcional)</em></td>
+<td>Se não preencher, usa o nome do contato. A IA completa este texto com o que o cliente disse.</td>
+</tr>
+<tr>
+<td><strong>Valor</strong> <em>(opcional)</em></td>
+<td>Valor estimado da oportunidade.</td>
+</tr>
+</tbody>
+</table>
+<div class="hint hint-warning">
+<p>Se o contato já tiver uma oportunidade aberta <strong>nesse mesmo funil</strong>, o agente não cria outra.</p>
+</div>
+<p><strong>Anotar no atendimento</strong></p>
+<table>
+<thead>
+<tr>
+<th>Campo</th>
+<th>O que preencher</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Nome da ação</strong> <em>(obrigatório)</em></td>
+<td>Identifica esta anotação na lista (ex: "Cliente sem estoque").</td>
+</tr>
+<tr>
+<td><strong>Texto da anotação</strong></td>
+<td>A IA completa este texto com o que o cliente disse. Aparece na aba <strong>Notas</strong> do atendimento — no máximo <strong>3 anotações por atendimento</strong>.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Avisar a equipe</strong></p>
+<table>
+<thead>
+<tr>
+<th>Campo</th>
+<th>O que preencher</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Nome da ação</strong> <em>(obrigatório)</em></td>
+<td>Identifica este aviso na lista (ex: "Cliente sem estoque").</td>
+</tr>
+<tr>
+<td><strong>Fila</strong> <em>(opcional)</em></td>
+<td>Fila que recebe o aviso. Deixe em "Nenhuma" se for avisar só atendentes específicos.</td>
+</tr>
+<tr>
+<td><strong>Atendentes</strong> <em>(opcional)</em></td>
+<td>Marque um ou mais atendentes que devem receber o aviso.</td>
+</tr>
+<tr>
+<td><strong>Mensagem do aviso</strong> <em>(obrigatório)</em></td>
+<td>Texto do aviso — a IA completa com o que o cliente disse. Toca <strong>uma vez por atendimento</strong>.</td>
+</tr>
+</tbody>
+</table>
+<div class="hint hint-warning">
+<p>Escolha uma <strong>fila</strong> ou pelo menos um <strong>atendente</strong> — sem um dos dois, o Conzap não deixa salvar a ação.</p>
+</div>
+<p><strong>Parar a IA para este contato</strong></p>
+<table>
+<thead>
+<tr>
+<th>Campo</th>
+<th>O que preencher</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Nome da ação</strong> <em>(obrigatório)</em></td>
+<td>Identifica esta ação na lista (ex: "Cliente sem estoque").</td>
+</tr>
+</tbody>
+</table>
+<div class="hint hint-warning">
+<p>A IA passa a conversa para a <strong>Fila de emergência</strong> (definida na aba Roteamento) e <strong>para de atender esse contato</strong> — para reverter, é preciso desbloquear o chatbot no cadastro do contato.</p>
+</div>
+<p><strong>Campos comuns a todas as ações</strong></p>
+<table>
+<thead>
+<tr>
+<th>Campo</th>
+<th>O que preencher</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Quando usar</strong> <em>(obrigatório)</em></td>
+<td>Descreva a situação da conversa em que esta ação deve acontecer — é por essa frase que o agente reconhece a hora certa. Ex: <em>"Quando o cliente disser que quer comprar ou pedir um orçamento"</em>.</td>
+</tr>
+<tr>
+<td><strong>Mensagem ao cliente</strong> <em>(opcional)</em></td>
+<td>Enviada só quando o agente executa a ação sem escrever nada junto, para o cliente não ficar sem resposta. Ex: <em>"Perfeito, já anotei isso por aqui."</em></td>
+</tr>
+</tbody>
+</table>
+<ol start="4">
+<li>Adicione quantas ações precisar.</li>
+<li>Em <strong>Mensagem padrão das ações</strong>, escreva uma mensagem de reserva para qualquer ação que não tenha mensagem própria — sem ela, a ação pode acontecer em silêncio.</li>
+</ol>
+<p>Clique em <strong>Salvar</strong>.</p>
+<hr />
+<h3><strong>Etapa 7: Configurar Dados e Ferramentas</strong></h3>
+<p>Na aba <strong>Ferramentas</strong>, você define o que mais o agente pode consultar e registrar: a Agenda nativa, mensagens agendadas, outros agentes, servidores MCP, automações externas e dados na ficha do contato.</p>
+<p><strong>Agenda</strong></p>
+<p>O agente consulta horários livres e reserva direto na Agenda do Conzap, sem precisar de ferramenta externa.</p>
+<ol>
+<li>Ative <strong>Deixar a IA consultar horários e reservar</strong>.</li>
+<li>Em <strong>Página de agendamento</strong> <em>(obrigatório)</em>, escolha a página de agendamento que o agente vai consultar.</li>
+<li>Em <strong>Serviços que a IA pode oferecer</strong> <em>(obrigatório)</em>, escolha quais serviços dessa página o agente pode oferecer ao cliente.</li>
+</ol>
+<div class="hint hint-info">
+<p>Em página com profissionais, vale o primeiro disponível na ordem da página. A Agenda só aparece em canais com telefone e fora de grupos. A confirmação, com o link para cancelar ou remarcar, é enviada pela própria página de agendamento.</p>
+</div>
+<p><strong>Mensagem agendada</strong></p>
+<p>O agente programa o envio de uma mensagem futura quando o cliente pedir.</p>
+<ol>
+<li>Ative <strong>Deixar a IA agendar uma mensagem para depois</strong>.</li>
+<li>Em <strong>Antecedência máxima (dias)</strong>, defina o prazo mais distante que o agente pode agendar (ex: <code>7</code>).</li>
+</ol>
+<div class="hint hint-info">
+<p>A IA só agenda quando o cliente pedir, e sempre dentro desse prazo. Nos canais oficiais, só dentro de 24 horas. A mensagem é agendada mesmo que o cliente responda antes. Se o atendimento já estiver encerrado, a resposta do cliente abre um atendimento novo.</p>
+</div>
+<p><strong>Consultar outros agentes</strong></p>
+<p>Antes de responder, o agente pode fazer uma pergunta a outro agente de IA, por exemplo, um agente treinado só com a tabela de preços. Quem responde ao cliente continua sendo este agente.</p>
+<ol>
+<li>Clique em <strong>Adicionar agente</strong>.</li>
+<li>Em <strong>Agente consultado</strong> <em>(obrigatório)</em>, escolha o agente.</li>
+<li>Em <strong>Quando consultar</strong>, explique em que situação consultar esse agente (ex.: <em>"dúvidas sobre preços, prazos de entrega ou formas de pagamento"</em>). A IA lê essa descrição para decidir.</li>
+</ol>
+<div class="hint hint-info">
+<p>Cada consulta é uma chamada de IA a mais, feita com a <strong>chave do agente consultado</strong>. Ele responde só com as próprias instruções e base de conhecimento, <strong>sem executar ações</strong>. São no máximo <strong>2 consultas por mensagem</strong>.</p>
+</div>
+<p><strong>Servidores MCP</strong></p>
+<p>Conecte o agente a ferramentas de um servidor MCP (n8n, Zapier, Make e outros). Primeiro o servidor é cadastrado na conta; depois você escolhe em cada agente quais servidores ele usa.</p>
+<p><em>Cadastrar o servidor:</em></p>
+<ol>
+<li>Na aba <strong>Ferramentas</strong>, clique em <strong>Gerenciar servidores</strong> (ou, na tela de Agentes de IA, em <strong>Servidores MCP</strong>).</li>
+<li>Clique em <strong>Adicionar servidor</strong> e preencha:</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Campo</th>
+<th>O que preencher</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Nome</strong> <em>(obrigatório)</em></td>
+<td>Nome para identificar o servidor (ex.: "Loja", "n8n").</td>
+</tr>
+<tr>
+<td><strong>Autenticação</strong></td>
+<td>Como o Conzap se identifica no servidor. Deixe em <strong>Sem autenticação</strong> se o servidor não exigir.</td>
+</tr>
+<tr>
+<td><strong>Endereço do servidor</strong> <em>(obrigatório)</em></td>
+<td>A URL do servidor MCP, começando com <code>https://</code>.</td>
+</tr>
+<tr>
+<td><strong>Tempo máximo de espera (segundos)</strong></td>
+<td>Quanto tempo o agente espera a resposta do servidor. Padrão: <code>15</code>.</td>
+</tr>
+<tr>
+<td><strong>Ativo</strong></td>
+<td>Liga ou desliga o servidor.</td>
+</tr>
+</tbody>
+</table>
+<ol start="3">
+<li>Clique em <strong>Testar</strong> para conferir a conexão e depois em <strong>Salvar</strong>.</li>
+<li>Com o servidor salvo, confira a lista em <strong>Ferramentas do servidor</strong> e <strong>aprove</strong> as ferramentas que os agentes podem usar.</li>
+</ol>
+<p><em>Usar no agente:</em></p>
+<ol>
+<li>Na aba <strong>Ferramentas</strong> do agente, em <strong>Servidores MCP</strong>, clique em <strong>Adicionar servidor</strong>.</li>
+<li>Escolha o servidor cadastrado e salve.</li>
+</ol>
+<div class="hint hint-info">
+<p>Alterações nos servidores MCP podem levar <strong>até 1 minuto</strong> para valer em todos os atendimentos.</p>
+</div>
+<p><strong>Ferramentas (automações externas)</strong></p>
+<p>Conecte o agente a uma automação externa (webhook): quando o cliente pedir algo que exige consulta, o agente aciona a automação e responde com o resultado. A cada consulta o Conzap envia os dados do atendimento (contato, protocolo e o que o agente precisa saber) e usa a resposta recebida na mensagem ao cliente.</p>
+<ol>
+<li>Clique em <strong>Adicionar ferramenta</strong>.</li>
+<li>Preencha:</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Campo</th>
+<th>O que preencher</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Nome</strong> <em>(obrigatório)</em></td>
+<td>Nome da ferramenta (ex: "Consultar pedido").</td>
+</tr>
+<tr>
+<td><strong>Senha de acesso</strong> <em>(opcional)</em></td>
+<td>Enviada junto da consulta para sua automação, caso ela valide um segredo.</td>
+</tr>
+<tr>
+<td><strong>Endereço da automação</strong> <em>(obrigatório)</em></td>
+<td>URL (webhook) que recebe a consulta e devolve a resposta. Por segurança, endereços de rede interna só funcionam se liberados em <strong>Configurações</strong>.</td>
+</tr>
+<tr>
+<td><strong>Quando usar</strong> <em>(obrigatório)</em></td>
+<td>Explique quando acionar esta ferramenta — a IA lê essa descrição para decidir. Ex: <em>"quando o cliente perguntar o status de um pedido pelo número"</em>.</td>
+</tr>
+</tbody>
+</table>
+<ol start="3">
+<li>Em <strong>Informações que o agente envia</strong>, clique em <strong>Adicionar</strong> para cada dado que a automação precisa receber (ex: <code>numero_pedido</code> — número do pedido informado pelo cliente) e marque <strong>Obrigatório</strong> quando o dado não puder faltar. Deixe a lista vazia para o agente mandar a pergunta do cliente em texto livre.</li>
+<li>Adicione quantas ferramentas precisar.</li>
+</ol>
+<p><strong>Dados a registrar</strong></p>
+<p>O agente anota na ficha do contato o que o cliente informar durante a conversa, e quem assumir o atendimento depois já encontra tudo preenchido.</p>
+<ol>
+<li>Ative <strong>Registrar dados na ficha do contato</strong>.</li>
+<li>Clique em <strong>Adicionar dado</strong> e preencha a chave (ex: <code>email</code>) e a descrição do que deve ser capturado (ex: "E-mail do cliente para envio da proposta").</li>
+<li>Repita para cada informação que o agente deve coletar.</li>
+</ol>
+<div class="hint hint-warning">
+<p><strong>Atenção:</strong> se alguém estiver com a ficha do contato aberta e salvar depois, o que o agente anotou nesse meio-tempo pode ser substituído.</p>
+</div>
+<p>Clique em <strong>Salvar</strong>.</p>
+<hr />
+<h3>Etapa 8: Ativar e colocar o agente para atender</h3>
+<ol>
+<li>Abra o agente em <strong>Editar</strong>, vá à aba <strong>Perfil</strong> e ligue a chave <strong>Ativo</strong>. Salve.</li>
+<li>Coloque o agente na linha de frente de uma das duas formas:</li>
+</ol>
+<ul>
+<li><strong>Em um canal:</strong> acesse <strong>Conexões</strong>, edite o canal desejado e abra a seção <strong>Agente de IA</strong>. No campo <strong>Agente vinculado ao canal</strong>, escolha o agente e clique em <strong>Salvar alterações</strong>. Com um agente vinculado, toda conversa nova daquele canal é atendida primeiro por ele.</li>
+</ul>
+<figure><img src="/assets/824980542f3fef661add.png" alt="" loading="lazy" width="179" /></figure>
+<ul>
+<li><strong>Em um fluxo:</strong> no <strong>Chat Flow</strong> (menu <strong>Automação &gt; Chat Flow</strong>), edite o passo em que o pré-atendimento deve começar, clique em <strong>Adicionar interação</strong> e escolha <strong>Agente de IA</strong>. No campo <strong>Agente de IA</strong> da interação, selecione o agente — ele assume a conversa a partir daquele ponto.</li>
+</ul>
+<figure><img src="/assets/d713294adfba2ceec52d.png" alt="" loading="lazy" width="241" /></figure>
+<hr />
+<h3><strong>Etapa 9: Conferir o agente no Mapa</strong></h3>
+<figure><img src="/assets/a7a1324654a6da09d556.png" alt="" loading="lazy" /></figure>
+<p>Na tela de Agentes de IA, clique em <strong>Mapa</strong> no cartão do agente. O mapa é uma <strong>visão só de leitura</strong> de tudo o que foi montado, ligado ao agente no centro:</p>
+<ul>
+<li><strong>Centro:</strong> status, modelo, início das instruções, quantas mensagens o agente lembra e se o resumo automático na transferência está ligado.</li>
+<li><strong>Canais</strong> em que o agente atende.</li>
+<li><strong>Conhecimento:</strong> artigos e fontes, com a quantidade de trechos de cada um, e se a busca inteligente está ligada.</li>
+<li><strong>Ferramentas</strong>, <strong>Ações</strong> e <strong>Dados a registrar</strong>.</li>
+<li><strong>Transferência inteligente:</strong> os destinos do roteamento e o tipo de cada um.</li>
+<li><strong>Palavra de saída.</strong></li>
+</ul>
+<p>Blocos tracejados indicam o que não está configurado (ex.: "Nenhuma ferramenta configurada"). Para alterar algo, clique em <strong>Editar</strong>.</p>
+<p>Use o mapa para revisar o agente antes de ativá-lo ou para entender rapidamente como um agente existente funciona.</p>
+<hr />
+<h3>Etapa 10: Acompanhar os atendimentos feitos pela IA</h3>
+<p>Enquanto o agente conversa com o cliente, o ticket fica na aba <strong>Pendentes</strong> de <strong>Atendimentos</strong>, com um ícone indicando que quem está respondendo é o Agente de IA.</p>
+<ul>
+<li>A equipe pode <strong>abrir o ticket e assumir a conversa</strong> a qualquer momento, respondendo normalmente no lugar da IA.</li>
+<li>Ou pode <strong>deixar em Pendentes</strong>, e o agente continua atendendo sozinho.</li>
+</ul>
+<p>Quando o agente transfere a conversa (pela <strong>palavra de saída</strong>, por identificar que o assunto exige humano, ou por um destino configurado no <strong>Roteamento</strong>), e o <strong>Resumo automático na transferência</strong> está ligado, ele registra uma <strong>nota interna</strong> no ticket com este formato:</p>
+<ul>
+<li><strong>Motivo (IA):</strong> por que a conversa foi transferida (ex: "Cliente deseja falar com um atendente humano").</li>
+<li>Um resumo em texto corrido dos principais assuntos tratados na conversa.</li>
+<li><strong>Fontes usadas:</strong> os artigos ou fontes da base de conhecimento que embasaram as respostas.</li>
+</ul>
+<figure><img src="/assets/0e2a2fa1737aed2d1686.png" alt="" loading="lazy" width="375" /></figure>
+<p>Isso permite que quem assumir o atendimento entenda o histórico sem precisar reler toda a conversa.</p>
+<hr />
+<h3><strong>Resumo das Funcionalidades</strong></h3>
+<table>
+<thead>
+<tr>
+<th>Funcionalidade</th>
+<th>Onde acessar</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Criar / editar / duplicar / excluir agente</td>
+<td>Menu <strong>Automação &gt; Agentes de IA</strong></td>
+</tr>
+<tr>
+<td>Criar agente ou equipe a partir de modelo</td>
+<td><strong>Agentes de IA &gt; Modelos prontos</strong></td>
+</tr>
+<tr>
+<td>Ver tudo o que o agente tem configurado</td>
+<td><strong>Agentes de IA &gt;</strong> botão <strong>Mapa</strong> no cartão do agente</td>
+</tr>
+<tr>
+<td>Nome, tom de voz, palavra de saída</td>
+<td>Aba <strong>Perfil</strong> do agente</td>
+</tr>
+<tr>
+<td>Chave da IA, URL base, modelo, mensagens lembradas, criatividade</td>
+<td>Aba <strong>Provedor</strong> do agente</td>
+</tr>
+<tr>
+<td>Artigos e fontes importadas (PDF, DOCX, XLSX, CSV, TXT, link, FAQ)</td>
+<td>Aba <strong>Conhecimento</strong> do agente</td>
+</tr>
+<tr>
+<td>Destinos de transferência (fila, atendente, Chat Flow ou outro agente), mensagem ao transferir, resumo automático, fila de emergência</td>
+<td>Aba <strong>Roteamento</strong> do agente</td>
+</tr>
+<tr>
+<td>Motivos que a IA escolhe ao encerrar sozinha</td>
+<td>Aba <strong>Roteamento &gt; Ao encerrar</strong> do agente</td>
+</tr>
+<tr>
+<td>Reservar o cliente pelo mesmo destino por um tempo, após transferir para um atendente</td>
+<td>Aba <strong>Roteamento &gt; Depois de transferir para um atendente</strong></td>
+</tr>
+<tr>
+<td>Aplicar etiqueta, mover no funil, criar oportunidade, anotar no atendimento, avisar a equipe, parar a IA para o contato</td>
+<td>Aba <strong>Ações</strong> do agente</td>
+</tr>
+<tr>
+<td>Registrar dados coletados na ficha do contato</td>
+<td>Aba <strong>Ferramentas &gt; Dados a registrar</strong> do agente</td>
+</tr>
+<tr>
+<td>Consultar e reservar horário na Agenda</td>
+<td>Aba <strong>Ferramentas &gt; Agenda</strong> do agente</td>
+</tr>
+<tr>
+<td>Agendar o envio de uma mensagem futura</td>
+<td>Aba <strong>Ferramentas &gt; Mensagem agendada</strong> do agente</td>
+</tr>
+<tr>
+<td>Consultar outro agente antes de responder</td>
+<td>Aba <strong>Ferramentas &gt; Consultar outros agentes</strong> do agente</td>
+</tr>
+<tr>
+<td>Cadastrar servidores MCP e aprovar ferramentas</td>
+<td><strong>Agentes de IA &gt; Servidores MCP</strong> ou <strong>Ferramentas &gt; Gerenciar servidores</strong></td>
+</tr>
+<tr>
+<td>Usar um servidor MCP no agente</td>
+<td>Aba <strong>Ferramentas &gt; Servidores MCP</strong> do agente</td>
+</tr>
+<tr>
+<td>Conectar o agente a uma automação externa (webhook)</td>
+<td>Aba <strong>Ferramentas &gt; Ferramentas</strong> do agente</td>
+</tr>
+<tr>
+<td>Vincular agente a um canal</td>
+<td><strong>Conexões &gt;</strong> editar canal <strong>&gt;</strong> seção <strong>Agente de IA</strong></td>
+</tr>
+<tr>
+<td>Usar agente dentro de um fluxo</td>
+<td><strong>Automação &gt; Chat Flow &gt;</strong> editar passo <strong>&gt; Adicionar interação &gt; Agente de IA</strong></td>
+</tr>
+<tr>
+<td>Acompanhar, assumir ou deixar a IA seguir um atendimento</td>
+<td><strong>Atendimentos &gt; Pendentes</strong></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3><strong>Encerramento</strong></h3>
+<p>Com o agente ativo, o pré-atendimento roda sozinho: o cliente é respondido na hora, com o tom da sua empresa e com base no seu conteúdo, pode ter o funil e a ficha atualizados automaticamente, e só chega à equipe quando realmente precisa — já com um resumo da conversa na nota interna. Revise os artigos da base periodicamente para manter as respostas corretas.</p>
+<hr />
+<h3><strong>Perguntas frequentes</strong></h3>
+<p><strong>Quem paga pelos tokens consumidos pelo agente?</strong> Você usa a sua própria chave de API do provedor de IA — cada empresa da sua base pode inclusive ter a chave dela. O consumo é cobrado diretamente pelo provedor, na conta associada à chave usada; não há taxa adicional do Conzap sobre esses tokens.</p>
+<p><strong>Dá para usar um provedor de IA local (on-premise)?</strong> Sim. Informe a URL da sua LLM local no campo <strong>URL Base da API (OpenAI)</strong> e a chave correspondente, desde que a rota siga o padrão de API da OpenAI — o padrão adotado por LiteLLM, LocalAI, Ollama e a maioria das LLMs abertas.</p>
+<p><strong>Dá para fazer vários agentes de IA trabalharem juntos (multiagentes)?</strong> Sim, de duas formas: (1) em <strong>Ferramentas &gt; Consultar outros agentes</strong>, o agente principal pergunta a outro agente antes de responder, mas continua sendo ele quem fala com o cliente; (2) no <strong>Roteamento</strong>, um destino do tipo <strong>Outro agente de IA</strong> passa a conversa para outro agente. Para orquestrar agentes externos, use <strong>Servidores MCP</strong> ou as <strong>Ferramentas</strong> (webhook).</p>
+<p><strong>A base de conhecimento alimentada por link se atualiza sozinha?</strong> Sim. Ao adicionar um link, o agente relê a página periodicamente para atualizar o conteúdo — se a informação da página mudar, a resposta do agente acompanha, sem precisar recadastrar o link.</p>
+
+<p><strong>Em quais canais o Agente de IA pode atender?</strong> WhatsApp (API oficial e não oficial), Instagram, Messenger, Telegram e Web Chat — os mesmos canais conversacionais do Conzap.</p>
+<p><strong>O agente pode "alucinar" e inventar uma resposta?</strong> Ele responde apenas com base na base de conhecimento que você cadastrou. Quando a pergunta foge do que está cadastrado, o comportamento esperado é transferir para um atendente ou fila (conforme configurado no <strong>Roteamento</strong>), em vez de inventar uma resposta.</p>
+<p><strong>Dá para combinar o Agente de IA com um Chat Flow tradicional (menu de opções)?</strong> Sim, nos dois sentidos. Você pode manter um Chat Flow de boas-vindas/triagem e, em um dos passos, usar a interação <strong>Agente de IA</strong> (ver Etapa 8) para transferir a conversa para o agente. E o agente também pode devolver a conversa para um Chat Flow: na aba <strong>Roteamento</strong>, crie um destino com <strong>Tipo: Fluxo</strong> (ver Etapa 5).</p>
+<hr />
+<p><strong>Possíveis Erros e Soluções</strong></p>
+<p><strong>O agente não responde em nenhuma conversa</strong></p>
+<p><strong>Causa:</strong> agente inativo ou não vinculado a um canal/fluxo. <strong>Solução:</strong> ligue a chave <strong>Ativo</strong> na aba <strong>Perfil</strong> e confirme o vínculo em <strong>Conexões</strong> (no canal) ou a interação <strong>Agente de IA</strong> no Chat Flow.</p>
+<p><strong>As respostas ignoram os artigos cadastrados</strong></p>
+<p><strong>Causa:</strong> a opção <strong>Usar base de conhecimento</strong> está desligada, ou os artigos estão inativos. <strong>Solução:</strong> na aba <strong>Conhecimento</strong>, ative <strong>Usar base de conhecimento</strong> e deixe cada artigo como <strong>Ativo</strong>.</p>
+<p><strong>Erro de autenticação / chave inválida ao testar</strong></p>
+<p><strong>Causa:</strong> chave da IA incorreta, sem créditos, ou <strong>URL Base</strong> preenchida de forma errada. <strong>Solução:</strong> gere uma nova chave no provedor e cole no campo <strong>Chave da IA</strong>. Se usa OpenAI oficial, deixe a <strong>URL Base</strong> em branco; se usa LiteLLM/LocalAI/Ollama, informe a URL completa <strong>com <code>/v1</code></strong> no final.</p>
+<p><strong>O documento importado não traz conteúdo para as respostas</strong></p>
+<p><strong>Causa:</strong> arquivo acima de 10 MB ou digitalizado (imagem sem texto). <strong>Solução:</strong> reduza o arquivo para até 10 MB e use um PDF/DOCX com texto selecionável. Documentos escaneados não são indexados.</p>
+<p><strong>A IA transfere para a fila errada (ou não transfere)</strong></p>
+<p><strong>Causa:</strong> descrição de <strong>Quando transferir</strong> genérica ou ausente. <strong>Solução:</strong> na aba <strong>Roteamento</strong>, detalhe cada destino com exemplos claros de assunto. Configure também a <strong>Fila de emergência</strong> para não deixar a conversa sem destino em caso de falha.</p>
+<p><strong>A ação de mover no funil / aplicar etiqueta não acontece</strong></p>
+<p><strong>Causa:</strong> descrição de <strong>Quando usar</strong> vaga, ou o <strong>Destino</strong> (etapa do funil/etiqueta) não foi selecionado. <strong>Solução:</strong> na aba <strong>Ações</strong>, detalhe a situação com exemplos concretos do que o cliente diria e confirme o <strong>Destino</strong> escolhido.</p>
+<p><strong>A ferramenta (webhook) não é acionada</strong></p>
+<p><strong>Causa:</strong> descrição de <strong>Quando usar</strong> genérica, ou o <strong>Endereço da automação</strong> é um endereço de rede interna sem liberação. <strong>Solução:</strong> detalhe melhor a situação de uso e, se o endereço for interno, libere-o em <strong>Configurações</strong>.</p>
+<p><strong>Um dado que a IA registrou sumiu da ficha do contato</strong></p>
+<p><strong>Causa:</strong> alguém abriu a ficha do contato antes e salvou depois, sobrescrevendo o que o agente havia anotado nesse meio-tempo. <strong>Solução:</strong> reabra a ficha, confira e reinsira o dado se necessário; evite editar a ficha manualmente enquanto a IA está atendendo o mesmo contato.</p>
+<p><strong>A ação Criar oportunidade não cria uma nova oportunidade</strong></p>
+<p><strong>Causa:</strong> comportamento esperado — o contato já tem uma oportunidade aberta nesse mesmo funil, e o agente não cria uma segunda. <strong>Solução:</strong> se precisar de uma oportunidade separada, use um funil diferente ou finalize/mova a oportunidade existente antes.</p>
+<p><strong>A anotação do agente não aparece na aba Notas do atendimento</strong></p>
+<p><strong>Causa:</strong> o atendimento já tem 3 anotações da ação <strong>Anotar no atendimento</strong> — esse é o limite por atendimento. <strong>Solução:</strong> revise as anotações existentes na aba <strong>Notas</strong>; remova alguma se precisar liberar espaço para uma nova.</p>
+<p><strong>O atendimento encerrado pela IA não mostra nenhum motivo</strong></p>
+<p><strong>Causa:</strong> comportamento esperado — nenhum motivo está marcado em <strong>Roteamento &gt; Ao encerrar</strong>. <strong>Solução:</strong> marque a caixa de cada motivo que a IA pode escolher. Se o motivo não aparecer na lista, cadastre-o antes como demanda, em Demanda.</p>
+<p><strong>O destino do tipo Fluxo não aparece para escolher</strong></p>
+<p><strong>Causa:</strong> o campo <strong>Fluxo</strong> só é exibido depois de selecionar <strong>Tipo: Fluxo</strong> no destino — com <strong>Tipo: Fila</strong>, aparece o campo <strong>Fila de destino</strong> no lugar. <strong>Solução:</strong> confira o campo <strong>Tipo</strong> do destino antes de procurar o campo de fluxo/fila.</p>
+<p><strong>A ação Avisar a equipe não salva</strong></p>
+<p><strong>Causa:</strong> nem <strong>Fila</strong> nem nenhum <strong>Atendente</strong> foi selecionado — pelo menos um dos dois é obrigatório. <strong>Solução:</strong> escolha uma fila em <strong>Fila</strong> ou marque pelo menos um nome em <strong>Atendentes</strong>.</p>
+<p><strong>O agente continua respondendo um contato que deveria estar bloqueado</strong></p>
+<p><strong>Causa:</strong> ou a condição de <strong>Quando usar</strong> da ação <strong>Parar a IA para este contato</strong> não bateu com a conversa, ou alguém já desbloqueou o chatbot no cadastro desse contato. <strong>Solução:</strong> detalhe melhor o <strong>Quando usar</strong> da ação e confira o bloqueio no cadastro do contato.</p>
+<p><strong>A ferramenta do servidor MCP não é usada pelo agente</strong></p>
+<p><strong>Causa:</strong> o servidor está inativo, a ferramenta não foi aprovada em <strong>Ferramentas do servidor</strong>, o servidor não foi adicionado na aba <strong>Ferramentas</strong> do agente, ou a alteração ainda não propagou. <strong>Solução:</strong> confira os três pontos e aguarde até 1 minuto depois de salvar.</p>
+<p><strong>O teste do servidor MCP falha</strong></p>
+<p><strong>Causa:</strong> endereço incorreto, servidor fora do ar, autenticação errada ou resposta mais lenta que o <strong>Tempo máximo de espera</strong>. <strong>Solução:</strong> confira o <strong>Endereço do servidor</strong> e a <strong>Autenticação</strong>; se o servidor for lento, aumente o tempo de espera.</p>
+<p><strong>O agente criado por modelo pronto não usa as perguntas de exemplo</strong></p>
+<p><strong>Causa:</strong> comportamento esperado. As perguntas de exemplo entram desativadas. <strong>Solução:</strong> na aba <strong>Conhecimento</strong>, complete as partes entre colchetes e ative cada pergunta.</p>
+
+<nav class="paginacao" aria-label="Navegação entre páginas"><a class="anterior" href="/configuracao-administrador/automacao/agendamentos/"><small>Anterior</small>Agendamentos</a><a class="proxima" href="/configuracao-administrador/automacao/aniversarios/"><small>Próxima</small>Aniversários</a></nav>
+</main>
+</div>
+</body>
+</html>
